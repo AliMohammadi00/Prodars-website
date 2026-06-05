@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../image/header-logo.png">
+    <title>پنل من پرودرس</title>
+
+    <meta name="description"
+        content="پرو درس، مرجع دوره‌های آموزش برنامه‌نویسی، طراحی وب و مهارت‌های دیجیتال با مدرس‌های حرفه‌ای و تمرین‌های پروژه‌محور." />
+
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/font.css">
+    <link rel="stylesheet" href="../css/_Normall.css">
+    <link rel="stylesheet" href="../css/graid.css">
+    <link rel="stylesheet" href="../css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="../css/app.css">
+    <link rel="stylesheet" href="../css/index.css">
+
+    <link rel="stylesheet" href="./css/user.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <svg class="hidden">
+        <symbol id="shopping-cart" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+        </symbol>
+        <symbol id="arrow-left-end-on-rectangle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+            stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15M12 9l-3 3m0 0 3 3m-3-3h12.75" />
+        </symbol>
+        <symbol id="chevron-down" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+        </symbol>
+        <symbol id="bars-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </symbol>
+        <symbol id="x-mark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+        </symbol>
+    </svg>
+
+    <div id="global-toast" class="toast"></div>
+
+
+    <article class="container">
+
+        <section class="user-panel">
+
+            <aside class="user-panel__relative">
+
+                <div class="user-panel__links">
+
+                    <div class="user-panel__top">
+                        <img class="user-panel__image" src="./image/user/teacher4.jpg" alt="user image">
+                        <div class="user-panel__little-info">
+                            <h3 class="little-info__name h3-size">علی محمدی</h3>
+                            <p class="little-info__phone-number p-size">09902468339</p>
+                        </div>
+                    </div>
+
+                    <div class="user-panel__links-bottom">
+                        <ul class="main-links">
+                            <li class="main-links__link-body">
+                                <a href="./index.html" class="main-links__a-tag p-size main-links__a-tag--active">
+                                    <span class="a-tag__detail a-tag__detail--active"></span>
+                                    خانه
+                                </a>
+                            </li>
+                            <li class="main-links__link-body">
+                                <a href="./courses.html" class="main-links__a-tag p-size">
+                                    <span class="a-tag__detail"></span>
+                                    دوره های من
+                                </a>
+                            </li>
+                            <li class="main-links__link-body">
+                                <a href="./my-tickets.html" class="main-links__a-tag p-size">
+                                    <span class="a-tag__detail"></span>
+                                    تیکت های من
+                                </a>
+                            </li>
+                            <li class="main-links__link-body">
+                                <a href="./my-questions.html" class="main-links__a-tag p-size">
+                                    <span class="a-tag__detail"></span>
+                                    پرسش های من
+                                </a>
+                            </li>
+                            <li class="main-links__link-body">
+                                <a href="./my-profile.html" class="main-links__a-tag p-size">
+                                    <span class="a-tag__detail"></span>
+                                    پروفایل من
+                                </a>
+                            </li>
+                            <li class="main-links__link-body">
+                                <a href="./offer-code.html" class="main-links__a-tag p-size">
+                                    <span class="a-tag__detail"></span>
+                                    کدهای تخفیف
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="user-panel__action-btns">
+                        <a href="../index.html" class="p-size go-to-site">بازگشت به سایت</a>
+                        <a href="#" class="p-size log-out">خروج از حساب کاربری</a>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- home page -->
+
+            <div class="user-panel__info-area">
+
+                <div class="container-boxes-3row__countainer info-area__show-total">
+
+                    <div class="show-total__boxes">
+                        <img class="boxes__image" src="image/totalIcons/1.webp" alt="user info image">
+                        <div class="boxes__description">
+                            <h3 class="boxes__tittle h3-size">24 دوره</h3>
+                            <p class="boxes__info p-size">دوره ها</p>
+                        </div>
+                    </div>
+
+                    <div class="show-total__boxes">
+                        <img class="boxes__image" src="image/totalIcons/2.webp" alt="user info image">
+                        <div class="boxes__description">
+                            <h3 class="boxes__tittle h3-size">14 پرسش</h3>
+                            <p class="boxes__info p-size">پرسش ها</p>
+                        </div>
+                    </div>
+
+                    <div class="show-total__boxes">
+                        <img class="boxes__image" src="image/totalIcons/3.webp" alt="user info image">
+                        <div class="boxes__description">
+                            <h3 class="boxes__tittle h3-size">4 تیکت</h3>
+                            <p class="boxes__info p-size">تیکت ها</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="last-buy">
+
+                    <div class="description-header">
+                        <div class="description-header__right-side">
+                            <h3 class="h3-size">آخرین دوره های خریداری شده</h3>
+                        </div>
+                        <div class="description-header__left-side">
+                            <a class="public_btn left-side__btn" href="courses.html">مشاهده همه</a>
+                        </div>
+                    </div>
+
+                    <div>
+
+                        <div class="swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="course-box-user-panel">
+                                        <a class="course-box-user-panel__image" href="#">
+                                            <img src="../image/courses/Cover-After-effects.jpg" alt="course image">
+                                        </a>
+                                        <h4 class="course-box-user-panel__name h4-size clamp-1">دوره صفر تا صد after
+                                            effect</h4>
+                                        <div class="box__part">
+                                            <a href="#" class="more-info__teacher">
+                                                <div class="teacher__photo">
+                                                    <img src="../image/teacher/teacher.jpg" alt="teacher picture"
+                                                        loading="lazy">
+                                                </div>
+                                                رضاابوالحسنی
+                                            </a>
+                                            <p class="info__description">4.8⭐</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="course-box-user-panel">
+                                        <a class="course-box-user-panel__image" href="#">
+                                            <img src="../image/courses/Cover-Excel.jpg" alt="course image">
+                                        </a>
+                                        <h4 class="course-box-user-panel__name h4-size clamp-1">دوره صفر تا صد Excel
+                                        </h4>
+                                        <div class="box__part">
+                                            <a href="#" class="more-info__teacher">
+                                                <div class="teacher__photo">
+                                                    <img src="../image/teacher/teacher2.jpg" alt="teacher picture"
+                                                        loading="lazy">
+                                                </div>
+                                                رضاابوالحسنی
+                                            </a>
+                                            <p class="info__description">4.8⭐</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="course-box-user-panel">
+                                        <a class="course-box-user-panel__image" href="#">
+                                            <img src="../image/courses/Cover-icdl.jpg" alt="course image">
+                                        </a>
+                                        <h4 class="course-box-user-panel__name h4-size clamp-1">دوره متخصص 7 مهارت اصلی
+                                            کامپیوتر
+                                            ICDL</h4>
+                                        <div class="box__part">
+                                            <a href="#" class="more-info__teacher">
+                                                <div class="teacher__photo">
+                                                    <img src="../image/teacher/teacher.jpg" alt="teacher picture"
+                                                        loading="lazy">
+                                                </div>
+                                                رضاابوالحسنی
+                                            </a>
+                                            <p class="info__description">4.8⭐</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="course-box-user-panel">
+                                        <a class="course-box-user-panel__image" href="#">
+                                            <img src="../image/courses/Cover-Python.jpg" alt="course image">
+                                        </a>
+                                        <h4 class="course-box-user-panel__name h4-size clamp-1">دوره متخصص python</h4>
+                                        <div class="box__part">
+                                            <a href="#" class="more-info__teacher">
+                                                <div class="teacher__photo">
+                                                    <img src="../image/teacher/teacher.jpg" alt="teacher picture"
+                                                        loading="lazy">
+                                                </div>
+                                                رضاابوالحسنی
+                                            </a>
+                                            <p class="info__description">4.8⭐</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                    <!-- اگر دوره ای خریداری نشده بود -->
+                    <!-- <div class="no-course-buy"> -->
+                    <!-- <h2 class="h2-size">هیچ دوره ای ندارید</h2> -->
+                    <!-- <a href="../courses.html" class="see-courses-btn public_btn">مشاهده دوره ها</a> -->
+                    <!-- </div> -->
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </article>
+
+    <!-- toasts -->
+    <script>
+        // showToast("عملیات موفق!", "info");
+        // showToast("خطا رخ داد!", "error");
+        // showToast("لطفاً ورودی‌ها را چک کنید", "warning");
+        // showToast("اطلاعات بارگذاری شد", "info");
+    </script>
+    <script src="../js/theme.js"></script>
+    <script src="../js/swiper-bundle.min.js"></script>
+    <script type="text/javascript">
+        const swiper = new Swiper('.swiper', {
+            pagination: {
+                el: '.swiper-pagination',
+            },
+            spaceBetween: 10,
+            breakpoints: {
+                250: {
+                    slidesPerView: 1,
+                },
+                460: {
+                    slidesPerView: 2,
+                },
+                768: {
+                    slidesPerView: 3,
+                },
+                1200: {
+                    slidesPerView: 4,
+                }
+
+            }
+        });
+    </script>
+</body>
+
+</html>

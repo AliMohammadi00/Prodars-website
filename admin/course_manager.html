@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>داشبورد مدیر</title>
+    <link rel="icon" type="image/png" href="../image/header-logo.png">
+
+    <meta name="description"
+        content="پرو درس، مرجع دوره‌های آموزش برنامه‌نویسی، طراحی وب و مهارت‌های دیجیتال با مدرس‌های حرفه‌ای و تمرین‌های پروژه‌محور." />
+
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/font.css">
+    <link rel="stylesheet" href="../css/_Normall.css">
+    <link rel="stylesheet" href="../css/graid.css">
+    <link rel="stylesheet" href="../css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="../css/app.css">
+    <link rel="stylesheet" href="../css/index.css">
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+
+    <svg class="hidden">
+        <symbol id="shopping-cart" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+        </symbol>
+        <symbol id="arrow-left-end-on-rectangle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+            stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15M12 9l-3 3m0 0 3 3m-3-3h12.75" />
+        </symbol>
+        <symbol id="chevron-down" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+        </symbol>
+        <symbol id="bars-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </symbol>
+        <symbol id="x-mark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+        </symbol>
+        <symbol id="moon-icon" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M21 12.79A9 9 0 0 1 11.21 3
+            7 7 0 1 0 21 12.79z"></path>
+        </symbol>
+
+        <!-- Sun Icon -->
+        <symbol id="sun-icon" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5" fill="currentColor"></circle>
+            <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="12" y1="1" x2="12" y2="4"></line>
+                <line x1="12" y1="20" x2="12" y2="23"></line>
+                <line x1="1" y1="12" x2="4" y2="12"></line>
+                <line x1="20" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="4.22" x2="6.34" y2="6.34"></line>
+                <line x1="17.66" y1="17.66" x2="19.78" y2="19.78"></line>
+                <line x1="4.22" y1="19.78" x2="6.34" y2="17.66"></line>
+                <line x1="17.66" y1="6.34" x2="19.78" y2="4.22"></line>
+            </g>
+        </symbol>
+    </svg>
+
+    <div class="admin-layout">
+
+        <!-- Sidebar -->
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+        <aside class="admin-sidebar" id="sidebar">
+
+            <div class="sidebar-top">
+                <h2 class="sidebar-logo">پنل ادمین</h2>
+                <button class="sidebar-close" id="sidebarClose">✕</button>
+            </div>
+
+            <nav class="sidebar-menu">
+                <a href="#">صفحه اصلی</a>
+                <a href="#" class="active">تمام دوره ها</a>
+                <a href="#">مدیریت معلم‌ها</a>
+                <a href="#">مدیریت مقالات</a>
+                <a href="#">مدیریت نظرات</a>
+                <a href="#">مدیریت دسته‌بندی‌ها</a>
+                <a href="#">مدیریت باکس کافینت</a>
+                <a href="#">کاربران</a>
+                <a href="#">درخواست ها</a>
+            </nav>
+
+            <div class="user-panel__action-btns">
+                <a href="../index.html" class="p-size go-to-site">بازگشت به سایت</a>
+                <a href="#" class="p-size log-out">خروج از حساب کاربری</a>
+            </div>
+
+        </aside>
+
+        <!-- Main -->
+        <main class="admin-main">
+
+            <!-- Header -->
+            <header class="admin-header">
+                <div class="menu-toggle" id="menuToggle">☰</div>
+
+                <button class="theme-toggle" id="themeToggle" aria-label="تغییر تم">
+                    <!-- پیش‌فرض: نمایش آیکن ماه (یعنی الان لایت هست، می‌تونی بری دارک) -->
+                    <svg class="theme-toggle__icon" id="themeToggleIcon">
+                        <use href="#moon-icon"></use>
+                    </svg>
+                </button>
+            </header>
+
+            <!-- Content -->
+            <section class="admin-content">
+
+                <div class="courses-header">
+                    <h1>مدیریت دوره‌ها</h1>
+                </div>
+
+                <div class="search-box">
+                    <input type="text" placeholder="جستجوی دوره...">
+                </div>
+
+                <table class="courses-table">
+                    <thead>
+                        <tr>
+                            <th>عکس</th>
+                            <th>عنوان</th>
+                            <th>قیمت</th>
+                            <th>دانشجو</th>
+                            <th>وضعیت</th>
+                            <th>عملیات</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td><img src="./image/courses/Cover-power.jpg" class="course-img"></td>
+                            <td>آموزش جاوااسکریپت</td>
+                            <td>1,200,000 تومان</td>
+                            <td>340</td>
+                            <td><span class="badge success">انتشار</span></td>
+                            <td>
+                                <button class="edit-btn">ویرایش</button>
+                                <button class="delete-btn">حذف</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+    <script src="../js/theme.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/menu.js"></script>
+</body>
+
+</html>

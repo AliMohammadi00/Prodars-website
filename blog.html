@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./image/header-logo.png">
+    <title>مقالات پرودرس</title>
+
+    <meta name="description"
+        content="پرو درس، مرجع دوره‌های آموزش برنامه‌نویسی، طراحی وب و مهارت‌های دیجیتال با مدرس‌های حرفه‌ای و تمرین‌های پروژه‌محور." />
+
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/font.css">
+    <link rel="stylesheet" href="./css/_Normall.css">
+    <link rel="stylesheet" href="./css/graid.css">
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./css/app.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+
+<body>
+
+    <svg class="hidden">
+        <symbol id="shopping-cart" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+        </symbol>
+        <symbol id="arrow-left-end-on-rectangle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+            stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15M12 9l-3 3m0 0 3 3m-3-3h12.75" />
+        </symbol>
+        <symbol id="chevron-down" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+        </symbol>
+        <symbol id="bars-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </symbol>
+        <symbol id="x-mark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+        </symbol>
+        <symbol id="moon-icon" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M21 12.79A9 9 0 0 1 11.21 3
+            7 7 0 1 0 21 12.79z"></path>
+        </symbol>
+
+        <!-- Sun Icon -->
+        <symbol id="sun-icon" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5" fill="currentColor"></circle>
+            <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="12" y1="1" x2="12" y2="4"></line>
+                <line x1="12" y1="20" x2="12" y2="23"></line>
+                <line x1="1" y1="12" x2="4" y2="12"></line>
+                <line x1="20" y1="12" x2="23" y2="12"></line>
+                <line x1="4.22" y1="4.22" x2="6.34" y2="6.34"></line>
+                <line x1="17.66" y1="17.66" x2="19.78" y2="19.78"></line>
+                <line x1="4.22" y1="19.78" x2="6.34" y2="17.66"></line>
+                <line x1="17.66" y1="6.34" x2="19.78" y2="4.22"></line>
+            </g>
+        </symbol>
+    </svg>
+
+    <div id="global-toast" class="toast"></div>
+
+    <div class="alarm">
+        <h3 class="alarm__text">
+            سایت در دست آپدیت است
+        </h3>
+    </div>
+
+    <header class="desktop-header">
+
+        <!-- menu container -->
+        <section class="container">
+
+            <section class="menu">
+
+                <!-- right menu -->
+                <!-- desktop -->
+                <nav class="menu__menu-links">
+
+                    <ul class="menu-links__menu">
+
+                        <li class="menu__item">
+                            <a href="./index.html" class="item__links">
+                                <img class="liks__site-logo" src="./image/logo.png" alt="website logo">
+                            </a>
+                        </li>
+
+                        <li class="menu__item menu__item--has-sub">
+
+                            <a href="./courses.html" class="item__links">دوره های آموزشی</a>
+                            <svg class="public_arrow">
+                                <use href="#chevron-down"></use>
+                            </svg>
+
+                            <!-- sub menu -->
+                            <div class="sub-menu">
+
+                                <div class="sub-menu__category">
+
+                                    <!-- graphic link -->
+                                    <div class="category__links">
+                                        <a href="./courses.html" class="links__a-tag a-tag--active"
+                                            active-links-id="Graphic">
+                                            گرافیک
+                                            <svg class="public_arrow">
+                                                <use href="#chevron-down"></use>
+                                            </svg>
+                                        </a>
+                                    </div>
+
+                                    <!-- front-end link -->
+                                    <div class="category__links">
+                                        <a href="./courses.html" class="links__a-tag" active-links-id="FrontEnd">
+                                            فرانت اند
+                                            <svg class="public_arrow">
+                                                <use href="#chevron-down"></use>
+                                            </svg>
+                                        </a>
+                                    </div>
+
+                                    <!-- back-end link -->
+                                    <div class="category__links">
+                                        <a href="./courses.html" class="links__a-tag" active-links-id="BackEnd">
+                                            بک اند
+                                            <svg class="public_arrow">
+                                                <use href="#chevron-down"></use>
+                                            </svg>
+                                        </a>
+                                    </div>
+
+                                </div>
+
+                                <div class="sub-menu__links">
+
+                                    <!-- graphic menu -->
+                                    <div class="links__boxes links__boxes--active" id="Graphic">
+                                        <a href="#">دوره فتوشاپ</a>
+                                        <a href="#">دوره ایلاستریتور</a>
+                                        <a href="#">دوره فتوشاپ</a>
+                                        <a href="#">دوره فتوشاپ</a>
+                                    </div>
+
+                                    <!-- front-end menu -->
+                                    <div class="links__boxes" id="FrontEnd">
+                                        <a href="#">دوره HTML/CSS</a>
+                                        <a href="#">دوره Javascript</a>
+                                        <a href="#">دوره React.js</a>
+                                        <a href="#">دوره tailwind</a>
+                                    </div>
+
+                                    <!-- back-end menu -->
+                                    <div class="links__boxes" id="BackEnd">
+                                        <a href="#">دوره PHP</a>
+                                        <a href="#">دوره Node.js</a>
+                                        <a href="#">دوره طراحی Database</a>
+                                        <a href="#">دوره Python</a>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </li>
+
+                        <li class="menu__item">
+                            <a href="./start-programing.html" class="item__links">شروع یادگیری</a>
+                        </li>
+
+                        <li class="menu__item">
+                            <a href="./blog.html" class="item__links">مقالات</a>
+                        </li>
+
+                        <li class="menu__item">
+                            <a href="./teacher.html" class="item__links">تدریس کنید</a>
+                        </li>
+
+                        <li class="menu__item">
+                            <a href="./about_us.html" class="item__links">درباره ما</a>
+                        </li>
+
+                        <li class="menu__item">
+                            <a href="./contact_us.html" class="item__links">تماس با ما</a>
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+                <!-- basket and login side -->
+                <div class="menu__action-side">
+
+
+                    <!-- basket icon -->
+                    <a href="./basket.html" class="action-side__basket">
+                        <svg class="action-side__icons header_icon">
+                            <use href="#shopping-cart"></use>
+                        </svg>
+                        <span class="basket__how-much-in">2</span>
+                    </a>
+
+                    <button class="theme-toggle" id="themeToggle" aria-label="تغییر تم">
+                        <!-- پیش‌فرض: نمایش آیکن ماه (یعنی الان لایت هست، می‌تونی بری دارک) -->
+                        <svg class="theme-toggle__icon" id="themeToggleIcon">
+                            <use href="#moon-icon"></use>
+                        </svg>
+                    </button>
+
+                    <!-- login icon -->
+                    <a href="./auth.html" class="action-side__login-btn public_btn">
+                        <svg class="action-side__icons header_icon">
+                            <use href="#arrow-left-end-on-rectangle"></use>
+                        </svg>
+                        ورود / ثبت نام
+                    </a>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </header>
+
+    <!-- ================================ -->
+    <!-- ================================ -->
+    <!-- ================================ -->
+    <!-- ================================ -->
+    <!-- menu mobile size -->
+
+    <header class="mobile-header">
+
+        <section class="container">
+            <section class="menu">
+
+                <nav class="menu__mobile">
+
+                    <div class="mobile__3-bars">
+                        <svg>
+                            <use href="#bars-3"></use>
+                        </svg>
+
+                    </div>
+
+                    <div>
+                        <img src="./image/logo.png" alt="website logo" class="logo-mobile-size">
+                    </div>
+
+                    <a href="basket.html" class="action-side__basket">
+                        <svg class="action-side__icons header_icon">
+                            <use href="#shopping-cart"></use>
+                        </svg>
+                        <span class="basket__how-much-in">2</span>
+                    </a>
+                </nav>
+
+                <div class="mobile__dynamic-menu">
+                    <div class="dynamic-menu__logo-handeler">
+                        <img src="./image/logo.png" alt="website logo" class="logo-mobile-size">
+                        <svg class="closeing-menu-btn">
+                            <use href="#x-mark"></use>
+                        </svg>
+                    </div>
+                    <ul class="dynamic-menu__menu">
+                        <li><a href="./index.html">صفحه اصلی</a></li>
+                        <li><a href="./courses.html">دوره های آموزشی</a></li>
+                        <li><a href="./start-programing.html">شروع یادگیری</a></li>
+                        <li><a href="./blog.html">مقالات</a></li>
+                        <li><a href="./teacher.html">تدریس کنید</a></li>
+                        <li><a href="./about_us.html">درباره ما</a></li>
+                        <li><a href="./contact_us.html">تماس با ما</a></li>
+                        <li class="theme-toggle theme-toggle--mobile" id="themeToggleMobile" aria-label="تغییر تم">
+                            <a>تغییر تم</a></li>
+                    </ul>
+                    <a href="./auth.html" class="mobile_login-btn">
+                        <svg class="login-mobile-size">
+                            <use href="#arrow-left-end-on-rectangle"></use>
+                        </svg>
+                        ورود / ثبت نام
+                    </a>
+                </div>
+
+            </section>
+        </section>
+
+    </header>
+    <!-- ================================ -->
+    <!-- ================================ -->
+    <!-- ================================ -->
+    <!-- ================================ -->
+    <!-- main part of site -->
+
+    <main>
+
+        <article class="container-boxes section--space">
+
+            <section class="container">
+
+                <div class="description-header">
+                    <div class="description-header__right-side">
+                        <h2 class="right-side__title">جدیدترین مقالات</h2>
+                    </div>
+                </div>
+
+                <section class="container-boxes-2row__countainer">
+                    <a href="./article.html" class="blog-design">
+                        <div class="blog-design__right">
+                            <img src="./image/courses/Cover-Excel.jpg" alt="blog image">
+                            <h2 class="blog-design__title">چجوری سایتی را بسازیم که رفرش نشه</h2>
+                        </div>
+                    </a>
+                    <a href="./article.html" class="blog-design">
+                        <div class="blog-design__right">
+                            <img src="./image/courses/Cover-Excel.jpg" alt="blog image">
+                            <h2 class="blog-design__title">چجوری سایتی را بسازیم که رفرش نشه</h2>
+                        </div>
+                    </a>
+                    <a href="./article.html" class="blog-design">
+                        <div class="blog-design__right">
+                            <img src="./image/courses/Cover-Excel.jpg" alt="blog image">
+                            <h2 class="blog-design__title">چجوری سایتی را بسازیم که رفرش نشه</h2>
+                        </div>
+                    </a>
+                    <a href="./article.html" class="blog-design">
+                        <div class="blog-design__right">
+                            <img src="./image/courses/Cover-Excel.jpg" alt="blog image">
+                            <h2 class="blog-design__title">چجوری سایتی را بسازیم که رفرش نشه</h2>
+                        </div>
+                    </a>
+                </section>
+
+            </section>
+
+        </article>
+
+        <article class="container section--space">
+            <div class="search-among-all">
+                <form action="" class="text__search">
+                    <input class="search__input" name="search" type="text" placeholder="جستجو . . .">
+                    <button class="search__btn">🔎</button>
+                </form>
+            </div>
+
+            <section>
+                <div class="container-boxes__countainer">
+                    <div class="box">
+                        <div>
+                            <a href="#" class="box__image">
+                                <img src="./image/courses/Cover-After-effects.jpg" alt="picture of course"
+                                    loading="lazy">
+                            </a>
+                        </div>
+                        <div class="box__info">
+                            <div>
+                                <h3 class="info__title clamp-2">دوره صفر تا صد پروفسور فوتوشاپ</h3>
+                                <p class="info__description clamp-2">با آموزش‌های پروژه‌محور و فارسی پرودرس
+                                    قدم‌به‌قدم
+                                    تا
+                                    بازار کار
+                                    در
+                                    کنار تو هستیم. بدون اتلاف
+                                    وقت، یاد بگیر و وارد دنیای برنامه‌نویسی شو.</p>
+                            </div>
+
+                        </div>
+                        <div class="box__btn-publish">
+                            <p class="info__description">زمان انتشار: 1401/01/01</p>
+                            <p class="info__description">بازدید: 250</p>
+                        </div>
+                        <div class="box__article-btn">
+                            <a href="./article.html" class="public_btn">مطالعه</a>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <div>
+                            <a href="#" class="box__image">
+                                <img src="./image/courses/Cover-After-effects.jpg" alt="picture of course"
+                                    loading="lazy">
+                            </a>
+                        </div>
+                        <div class="box__info">
+                            <div>
+                                <h3 class="info__title clamp-2">دوره صفر تا صد پروفسور فوتوشاپ</h3>
+                                <p class="info__description clamp-2">با آموزش‌های پروژه‌محور و فارسی پرودرس
+                                    قدم‌به‌قدم
+                                    تا
+                                    بازار کار
+                                    در
+                                    کنار تو هستیم. بدون اتلاف
+                                    وقت، یاد بگیر و وارد دنیای برنامه‌نویسی شو.</p>
+                            </div>
+
+                        </div>
+                        <div class="box__btn-publish">
+                            <p class="info__description">زمان انتشار: 1401/01/01</p>
+                            <p class="info__description">بازدید: 250</p>
+                        </div>
+                        <div class="box__article-btn">
+                            <a href="./article.html" class="public_btn">مطالعه</a>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <div>
+                            <a href="#" class="box__image">
+                                <img src="./image/courses/Cover-After-effects.jpg" alt="picture of course"
+                                    loading="lazy">
+                            </a>
+                        </div>
+                        <div class="box__info">
+                            <div>
+                                <h3 class="info__title clamp-2">دوره صفر تا صد پروفسور فوتوشاپ</h3>
+                                <p class="info__description clamp-2">با آموزش‌های پروژه‌محور و فارسی پرودرس
+                                    قدم‌به‌قدم
+                                    تا
+                                    بازار کار
+                                    در
+                                    کنار تو هستیم. بدون اتلاف
+                                    وقت، یاد بگیر و وارد دنیای برنامه‌نویسی شو.</p>
+                            </div>
+
+                        </div>
+                        <div class="box__btn-publish">
+                            <p class="info__description">زمان انتشار: 1401/01/01</p>
+                            <p class="info__description">بازدید: 250</p>
+                        </div>
+                        <div class="box__article-btn">
+                            <a href="./article.html" class="public_btn">مطالعه</a>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <div>
+                            <a href="#" class="box__image">
+                                <img src="./image/courses/Cover-After-effects.jpg" alt="picture of course"
+                                    loading="lazy">
+                            </a>
+                        </div>
+                        <div class="box__info">
+                            <div>
+                                <h3 class="info__title clamp-2">دوره صفر تا صد پروفسور فوتوشاپ</h3>
+                                <p class="info__description clamp-2">با آموزش‌های پروژه‌محور و فارسی پرودرس
+                                    قدم‌به‌قدم
+                                    تا
+                                    بازار کار
+                                    در
+                                    کنار تو هستیم. بدون اتلاف
+                                    وقت، یاد بگیر و وارد دنیای برنامه‌نویسی شو.</p>
+                            </div>
+
+                        </div>
+                        <div class="box__btn-publish">
+                            <p class="info__description">زمان انتشار: 1401/01/01</p>
+                            <p class="info__description">بازدید: 250</p>
+                        </div>
+                        <div class="box__article-btn">
+                            <a href="./article.html" class="public_btn">مطالعه</a>
+                        </div>
+                    </div>
+                    <div class="box">
+                        <div>
+                            <a href="#" class="box__image">
+                                <img src="./image/courses/Cover-After-effects.jpg" alt="picture of course"
+                                    loading="lazy">
+                            </a>
+                        </div>
+                        <div class="box__info">
+                            <div>
+                                <h3 class="info__title clamp-2">دوره صفر تا صد پروفسور فوتوشاپ</h3>
+                                <p class="info__description clamp-2">با آموزش‌های پروژه‌محور و فارسی پرودرس
+                                    قدم‌به‌قدم
+                                    تا
+                                    بازار کار
+                                    در
+                                    کنار تو هستیم. بدون اتلاف
+                                    وقت، یاد بگیر و وارد دنیای برنامه‌نویسی شو.</p>
+                            </div>
+
+                        </div>
+                        <div class="box__btn-publish">
+                            <p class="info__description">زمان انتشار: 1401/01/01</p>
+                            <p class="info__description">بازدید: 250</p>
+                        </div>
+                        <div class="box__article-btn">
+                            <a href="./article.html" class="public_btn">مطالعه</a>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <div>
+                            <a href="#" class="box__image">
+                                <img src="./image/courses/Cover-After-effects.jpg" alt="picture of course"
+                                    loading="lazy">
+                            </a>
+                        </div>
+                        <div class="box__info">
+                            <div>
+                                <h3 class="info__title clamp-2">دوره صفر تا صد پروفسور فوتوشاپ</h3>
+                                <p class="info__description clamp-2">با آموزش‌های پروژه‌محور و فارسی پرودرس
+                                    قدم‌به‌قدم
+                                    تا
+                                    بازار کار
+                                    در
+                                    کنار تو هستیم. بدون اتلاف
+                                    وقت، یاد بگیر و وارد دنیای برنامه‌نویسی شو.</p>
+                            </div>
+
+                        </div>
+                        <div class="box__btn-publish">
+                            <p class="info__description">زمان انتشار: 1401/01/01</p>
+                            <p class="info__description">بازدید: 250</p>
+                        </div>
+                        <div class="box__article-btn">
+                            <a href="./article.html" class="public_btn">مطالعه</a>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <div>
+                            <a href="#" class="box__image">
+                                <img src="./image/courses/Cover-After-effects.jpg" alt="picture of course"
+                                    loading="lazy">
+                            </a>
+                        </div>
+                        <div class="box__info">
+                            <div>
+                                <h3 class="info__title clamp-2">دوره صفر تا صد پروفسور فوتوشاپ</h3>
+                                <p class="info__description clamp-2">با آموزش‌های پروژه‌محور و فارسی پرودرس
+                                    قدم‌به‌قدم
+                                    تا
+                                    بازار کار
+                                    در
+                                    کنار تو هستیم. بدون اتلاف
+                                    وقت، یاد بگیر و وارد دنیای برنامه‌نویسی شو.</p>
+                            </div>
+
+                        </div>
+                        <div class="box__btn-publish">
+                            <p class="info__description">زمان انتشار: 1401/01/01</p>
+                            <p class="info__description">بازدید: 250</p>
+                        </div>
+                        <div class="box__article-btn">
+                            <a href="./article.html" class="public_btn">مطالعه</a>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <div>
+                            <a href="#" class="box__image">
+                                <img src="./image/courses/Cover-After-effects.jpg" alt="picture of course"
+                                    loading="lazy">
+                            </a>
+                        </div>
+                        <div class="box__info">
+                            <div>
+                                <h3 class="info__title clamp-2">دوره صفر تا صد پروفسور فوتوشاپ</h3>
+                                <p class="info__description clamp-2">با آموزش‌های پروژه‌محور و فارسی پرودرس
+                                    قدم‌به‌قدم
+                                    تا
+                                    بازار کار
+                                    در
+                                    کنار تو هستیم. بدون اتلاف
+                                    وقت، یاد بگیر و وارد دنیای برنامه‌نویسی شو.</p>
+                            </div>
+
+                        </div>
+                        <div class="box__btn-publish">
+                            <p class="info__description">زمان انتشار: 1401/01/01</p>
+                            <p class="info__description">بازدید: 250</p>
+                        </div>
+                        <div class="box__article-btn">
+                            <a href="./article.html" class="public_btn">مطالعه</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="see-more-btn">
+                    <a href="" class="public_btn">مشاهده بیشتر</a>
+                </div>
+            </section>
+        </article>
+
+    </main>
+
+    <!-- ================================ -->
+    <!-- ================================ -->
+    <!-- ================================ -->
+    <!-- ================================ -->
+    <!-- footer part of site -->
+
+    <footer class="footer">
+        <section class="container">
+            <div class="footer__wrapper">
+
+                <div class="footer__col footer__about">
+                    <h3 class="footer__title">درباره پرودرس</h3>
+                    <p class="footer__desc">
+                        پرودرس یک پلتفرم آموزش مهارت‌های کاربردی در حوزه برنامه‌نویسی،
+                        طراحی و تکنولوژی است که با کمک اساتید حرفه‌ای به شما کمک
+                        می‌کند سریع‌تر وارد بازار کار شوید.
+                    </p>
+
+                    <div class="footer__enamad">
+                        <a referrerpolicy='origin' target='_blank'
+                            href='https://trustseal.enamad.ir/?id=713964&Code=XQEDKDuFLJr59NmsCDTY2KZOrnMFNMwQ'>
+                            <img referrerpolicy='origin'
+                                src='https://trustseal.enamad.ir/logo.aspx?id=713964&Code=XQEDKDuFLJr59NmsCDTY2KZOrnMFNMwQ'>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">دسترسی سریع</h3>
+                    <ul class="footer__links">
+                        <li><a href="./index.html">صفحه اصلی</a></li>
+                        <li><a href="./about_us.html">دوره‌ها</a></li>
+                        <li><a href="#">اساتید</a></li>
+                        <li><a href="./blog.html">بلاگ</a></li>
+                        <li><a href="./about_us.html">درباره ما</a></li>
+                        <li><a href="./contact_us.html">تماس با ما</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">دوره‌ها</h3>
+                    <ul class="footer__links">
+                        <li><a href="./details.html">آموزش HTML</a></li>
+                        <li><a href="./details.html">آموزش CSS</a></li>
+                        <li><a href="./details.html">آموزش JavaScript</a></li>
+                        <li><a href="./details.html">آموزش React</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__title">شبکه‌های اجتماعی</h3>
+                    <div class="footer__socials">
+                        <a href="#">Telegram</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer__bottom">
+                <p>made by Ali Mohammadi & Reza Abolhassani</p>
+            </div>
+
+        </section>
+    </footer>
+
+    <div id="notice-modal" class="modal">
+        <div class="modal-content">
+            <p>به دلیل انجام به‌روزرسانی‌های فنی در سایت، امکان خرید آنلاین دوره‌ها به‌طور موقت غیرفعال است.</p>
+            <p>برای تهیه دوره یا دریافت راهنمایی، لطفاً مستقیماً با مدیریت تماس بگیرید یا پیام دهید:</p>
+
+            <h3>09046712262</h3>
+
+            <p>متشکریم از صبوری و همراهی شما. 🌟</p>
+
+            <button class="close-btn" onclick="closeModal()">متوجه شدم</button>
+        </div>
+    </div>
+
+    <div class="overlay"></div>
+    <script src="./js/theme.js"></script>
+    <script src="./js/menu.js"></script>
+    <script src="./js/swiper-bundle.min.js"></script>
+    <script type="text/javascript">
+        const swiper = new Swiper('.swiper', {
+            pagination: {
+                el: '.swiper-pagination',
+            },
+            spaceBetween: 10,
+            breakpoints: {
+                250: {
+                    slidesPerView: 1,
+                },
+                460: {
+                    slidesPerView: 2,
+                },
+                768: {
+                    slidesPerView: 3,
+                },
+                1200: {
+                    slidesPerView: 4,
+                }
+
+            }
+        });
+    </script>
+
+    <!-- toasts -->
+    <script>
+        // showToast("عملیات موفق!", "info");
+        // showToast("خطا رخ داد!", "error");
+        // showToast("لطفاً ورودی‌ها را چک کنید", "warning");
+        // showToast("اطلاعات بارگذاری شد", "info");
+    </script>
+</body>
+
+</html>

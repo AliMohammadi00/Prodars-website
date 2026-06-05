@@ -1,0 +1,789 @@
+/* font sizes */
+
+.h1-size {
+    font-size: 3.8rem;
+    color: var(--text-color);
+    font-family: "Dana Demi Bold";
+}
+
+.h2-size {
+    font-size: 2.8rem;
+    color: var(--text-color);
+    font-family: "Dana Demi Bold";
+}
+
+.h3-size {
+    font-size: 1.6rem;
+    color: var(--text-color);
+    font-family: "Dana Demi Bold";
+}
+
+.h4-size {
+    font-size: 1.2rem;
+    color: var(--text-color);
+    font-family: "Dana Demi Bold";
+}
+
+.h5-size {
+    font-size: 1rem;
+    color: var(--text-color);
+    font-family: "Dana Demi Bold";
+}
+
+.p-size {
+    font-size: 1.5rem;
+    color: var(--second-text-color);
+}
+
+/* other code */
+/* ========= */
+/* ========= */
+
+.user-panel {
+    display: flex;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.user-panel__relative {
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    /* background: var(--box-bg); */
+}
+
+.user-panel__links {
+    width: 100%;
+    height: fit-content;
+    background: var(--box-bg);
+    border-radius: 1.5rem;
+    padding: 2rem;
+    box-shadow: 0 0 8px 3px #00000010;
+}
+
+.user-panel__top {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.user-panel__image {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+}
+
+.user-panel__little-info {}
+
+.little-info__name {}
+
+.little-info__phone-number {}
+
+.user-panel__links-bottom {}
+
+.main-links {
+    display: flex;
+    flex-direction: column;
+    margin-top: 1.5rem;
+    gap: 1rem;
+}
+
+.main-links__link-body {
+    padding: .5rem;
+}
+
+.main-links__a-tag {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    color: var(--text-color);
+}
+
+.main-links__a-tag--active {
+    color: var(--main-color);
+}
+
+.a-tag__detail {
+    width: .3rem;
+    height: 2.5rem;
+    border-radius: .2rem;
+    background: var(--main-color);
+    display: block;
+    margin-left: 1rem;
+    visibility: hidden;
+}
+
+.a-tag__detail--active {
+    visibility: visible;
+}
+
+.user-panel__info-area {
+    width: 80%;
+}
+
+.info-area__show-total {
+    background: var(--box-bg);
+    border-radius: 1.5rem;
+    padding: 2rem;
+    box-shadow: var(--shadow);
+}
+
+.show-total__boxes {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.boxes__image {
+    width: 10rem;
+}
+
+.boxes__description {}
+
+.boxes__tittle {}
+
+.boxes__info {}
+
+
+
+
+
+.last-buy {
+    background: var(--box-bg);
+    border-radius: 1.5rem;
+    padding: 2rem;
+    box-shadow: var(--shadow);
+    margin-top: 2rem;
+}
+
+
+.course-box-user-panel {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    border: .1rem solid var(--second-box-bg);
+    border-radius: 1.5rem;
+    padding: 1rem;
+    box-shadow: var(--shadow);
+
+}
+
+.course-box-user-panel__image {
+    width: 100%;
+}
+
+.course-box-user-panel__image>img {
+    width: 100%;
+    border-radius: .8rem;
+}
+
+.course-box-user-panel__name {
+    margin-bottom: 1.2rem;
+}
+
+.no-course-buy {
+    background: var(--main-color);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    border-radius: .8rem;
+}
+
+.no-course-buy>h2 {
+    color: var(--third-text-color);
+}
+
+.see-courses-btn {
+    margin-top: .5rem;
+    padding: 1rem;
+    border-radius: .8rem;
+    background: var(--box-bg);
+    color: var(--main-color);
+    font-size: 1.5rem;
+    transition: all .3s ease-in-out;
+}
+
+.bg-color-user-panel {
+    background: var(--box-bg);
+    border-radius: 1.5rem;
+    padding: 2rem;
+}
+
+/* tickets */
+
+/* هدر صفحه تیکت‌ها */
+.tickets-header {
+    background: var(--box-bg);
+    border-radius: 1.5rem;
+    padding: 1.5rem 2rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.tickets-header__btn {
+    font-size: 1.4rem;
+    font-family: "Dana Medium";
+    border: none;
+    background: var(--second-box-bg);
+    transition: all ease-in-out .3s;
+    color: var(--second-text-color);
+}
+
+.tickets-header__btn:hover {
+    background: var(--main-color);
+    color: var(--third-text-color);
+}
+
+/* لیست تیکت‌ها */
+.tickets-list {
+    background: var(--box-bg);
+    border-radius: 1.5rem;
+    padding: 2rem;
+    box-shadow: var(--shadow);
+}
+
+/* فیلترها */
+.tickets-filters {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+}
+
+.tickets-filters__group {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+.tickets-select {
+    padding: 0.6rem 1rem;
+    border-radius: 0.8rem;
+    border: 1px solid var(--second-box-bg);
+    background: var(--main-bg);
+    color: var(--text-color);
+    font-size: 1.3rem;
+    font-family: "Dana Medium";
+}
+
+/* جدول تیکت‌ها */
+.tickets-table {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.tickets-table__row {
+    display: grid;
+    grid-template-columns: 0.8fr 2fr 1.5fr 1.4fr 1.2fr 1.5fr;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid var(--second-box-bg);
+    background: var(--main-bg);
+    color: var(--text-color);
+    text-decoration: none;
+    transition: background .2s ease, box-shadow .2s ease, transform .1s ease;
+}
+
+.tickets-table__row--head {
+    background: var(--second-box-bg);
+    font-family: "Dana Demi Bold";
+    font-size: 1.3rem;
+    border: none;
+    cursor: default;
+}
+
+.tickets-table__row:not(.tickets-table__row--head):hover {
+    background: var(--box-bg);
+    box-shadow: 0 0 6px 0 #00000015;
+    transform: translateY(-1px);
+}
+
+.tickets-table__title {
+    font-size: 1.4rem;
+}
+
+/* وضعیت تیکت */
+.ticket-status {
+    padding: 0.3rem .7rem;
+    border-radius: 999px;
+    font-size: 1.2rem;
+    white-space: nowrap;
+}
+
+.ticket-status--open {
+    background: var(--ticket-open-bg);
+    color: var(--ticket-open-text);
+}
+
+.ticket-status--answered {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.ticket-status--closed {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+/* اولویت */
+.ticket-priority {
+    padding: 0.3rem .7rem;
+    border-radius: 999px;
+    font-size: 1.2rem;
+    white-space: nowrap;
+}
+
+.ticket-priority--low {
+    background: #e2e3e5;
+    color: #383d41;
+}
+
+.ticket-priority--medium {
+    background: #cce5ff;
+    color: #004085;
+}
+
+.ticket-priority--high {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* زمانی که تیکتی وجود ندارد */
+.tickets-empty {
+    text-align: center;
+}
+
+/* فرم تیکت جدید */
+.ticket-form {
+    background: var(--box-bg);
+    border-radius: 1.5rem;
+    padding: 2rem;
+    box-shadow: var(--shadow);
+    margin-top: 2rem;
+    display: none;
+    /* اول مخفی، با JS نمایش بده */
+}
+
+
+
+
+
+
+.ticket-form--active {
+    display: block;
+}
+
+.ticket-form__group {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    margin-bottom: 1.2rem;
+}
+
+.ticket-input {
+    padding: 0.8rem 1rem;
+    border-radius: 0.8rem;
+    border: 1px solid var(--second-box-bg);
+    background: var(--main-bg);
+    color: var(--text-color);
+    font-size: 1.4rem;
+    font-family: "Dana Medium";
+}
+
+.ticket-input--textarea {
+    resize: vertical;
+}
+
+.ticket-form__actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.ticket-form__actions>button {
+    font-size: 1.4rem;
+    font-family: "Dana Medium";
+    border: none;
+    background: var(--second-box-bg);
+    transition: all ease-in-out .3s;
+    color: var(--second-text-color);
+}
+
+.ticket-form__actions>button:hover {
+    background: var(--main-color);
+    color: var(--third-text-color);
+}
+
+/* question page */
+
+.questions-page {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: var(--shadow);
+}
+
+.questions-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.questions-filters {
+    margin-top: 1.5rem;
+}
+
+.filter-select {
+    width: 200px;
+    padding: .8rem 1rem;
+    border-radius: .8rem;
+    border: 1px solid var(--second-text-color);
+    background: var(--box-bg);
+    color: var(--second-text-color);
+    font-family: "Dana Medium";
+}
+
+.questions-list {
+    margin-top: 2rem;
+}
+
+.question-item {
+    display: grid;
+    grid-template-columns: 3fr 2fr 1.5fr 1fr;
+    padding: 1.2rem;
+    border-bottom: 1px solid var(--second-box-bg);
+    text-decoration: none;
+    color: inherit;
+    transition: background .2s;
+    color: var(--text-color);
+}
+
+.question-item:hover {
+    background: var(--second-box-bg);
+}
+
+.question-title {
+    font-weight: bold;
+}
+
+.question-status {
+    padding: .4rem .8rem;
+    border-radius: .6rem;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.question-status--answered {
+    background: #d4edda;
+    color: #155724;
+}
+
+.question-status--pending {
+    background: #ffe8a1;
+    color: #8a6d00;
+}
+
+.question-form {
+    margin-top: 2rem;
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: var(--shadow);
+    display: none;
+}
+
+.question-form.active {
+    display: block;
+}
+
+.question-form input,
+.question-form select,
+.question-form textarea,
+.question-form button {
+    font-family: "Dana Medium";
+}
+
+.question-form input,
+.question-form select,
+.question-form textarea {
+    width: 100%;
+    padding: .9rem 1rem;
+    border: 1px solid var(--second-text-color);
+    border-radius: .8rem;
+    margin-bottom: 1.5rem;
+    background: var(--main-bg);
+}
+
+.question-form textarea {
+    height: 150px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.button-primary {
+    background: var(--main-color);
+    color: var(--third-text-color);
+    border: none;
+    padding: .9rem 1.8rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    font-family: "Dana Medium";
+}
+
+.button-secondary {
+    background: var(--second-box-bg);
+    border: none;
+    padding: .9rem 1.8rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    font-family: "Dana Medium";
+}
+
+.profile-wrapper {
+    width: 100%;
+    padding: 2rem;
+}
+
+.profile-title {
+    margin-bottom: 2rem;
+}
+
+/* کارت اصلی پروفایل */
+.profile-card {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: var(--shadow);
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start;
+}
+
+/* بخش تصویر پروفایل */
+.profile-avatar-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.profile-avatar-box img {
+    width: 150px;
+    height: 150px;
+    border-radius: 100%;
+    object-fit: cover;
+    border: 3px solid var(--main-color);
+    box-shadow: var(--shadow);
+}
+
+.avatar-upload-btn {
+    background: var(--main-color);
+    color: #fff;
+    padding: .6rem 1.4rem;
+    border-radius: .8rem;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.avatar-upload-btn:hover {
+    opacity: .85;
+}
+
+#avatar-input {
+    display: none;
+}
+
+/* فرم اطلاعات */
+.profile-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.profile-row {
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+}
+
+.profile-row label {
+    color: var(--text-color);
+}
+
+.profile-row input {
+    border: 1px solid var(--border-color);
+    border-radius: .8rem;
+    padding: 1rem 1.2rem;
+    background: var(--input-bg);
+    font-size: 1.4rem;
+    font-family: "Dana Medium";
+    transition: .25s;
+}
+
+.profile-row input:focus {
+    border-color: var(--main-color);
+    background: #fff;
+}
+
+/* دکمه ذخیره */
+.profile-save-btn {
+    margin-top: 1rem;
+    background: var(--main-color);
+    color: var(--third-text-color);
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: .3s;
+    text-align: center;
+    font-family: "Dana Demi Bold";
+    border: none;
+}
+
+.profile-save-btn:hover {
+    opacity: .9;
+}
+
+/* ticket chat area */
+
+.ticket-view {
+    margin-top: 3rem;
+    background: var(--box-bg);
+    border-radius: 1.4rem;
+    padding: 2.4rem;
+    border: .1rem solid var(--forthe-text-color);
+    display: none;
+}
+
+/* هدر */
+.ticket-view__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+/* چت */
+.ticket-chat {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+/* پیام */
+.ticket-message {
+    max-width: 60rem;
+    padding: 1.4rem 1.8rem;
+    border-radius: 1.2rem;
+    position: relative;
+}
+
+/* پیام کاربر */
+.ticket-message--user {
+    background: var(--main-color);
+    color: var(--third-text-color);
+    align-self: flex-end;
+}
+
+/* پیام پشتیبانی */
+.ticket-message--support {
+    background: var(--second-box-bg);
+    align-self: flex-start;
+}
+
+/* زمان */
+.ticket-message__time {
+    display: block;
+    font-size: 1.2rem;
+    margin-top: .6rem;
+    opacity: .7;
+    color: var(--second-text-color);
+}
+
+/* پیام بسته بودن */
+.ticket-closed-msg {
+    margin-top: 2rem;
+    padding: 1.4rem;
+    border-radius: 1rem;
+    background: var(--second-box-bg);
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+.offer-codes {
+    width: 100%;
+}
+
+.offer-codes__header {
+    margin-bottom: 2rem;
+}
+
+.offer-codes__list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.offer-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--box-bg);
+    padding: 1.6rem;
+    border-radius: 1rem;
+    border: 1px solid var(--second-box-bg);
+}
+
+.offer-card__code {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.offer-card__detail {
+    margin: .5rem 0;
+}
+
+.offer-card__expire {
+    font-size: 1.2rem;
+    color: var(--third-text-color);
+}
+
+.copy-btn {
+    padding: .7rem 1.5rem;
+    border-radius: .6rem;
+    border: none;
+    cursor: pointer;
+    background: var(--main-color);
+    color: var(--third-text-color);
+    font-size: 1.3rem;
+}
+
+
+input,
+textarea,
+select,
+button {
+    font-family: "Dana Medium";
+}

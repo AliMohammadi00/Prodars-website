@@ -1,0 +1,1523 @@
+.panel {
+    display: flex;
+    min-height: 100vh;
+    background: var(--Second-box-bg);
+}
+
+.panel-sidebar {
+    width: 26rem;
+    background: var(--box-bg);
+    box-shadow: var(--shadow);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.panel-logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--main-color);
+    font-family: "Morabba Bold";
+}
+
+.panel-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+.panel-menu__item {
+    padding: 1.2rem 1.6rem;
+    border-radius: 0.8rem;
+    color: var(--text-color);
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.panel-menu__item:hover {
+    background: var(--main-color);
+    color: var(--third-text-color);
+}
+
+.panel-menu__item.active {
+    background: var(--main-color);
+    color: var(--third-text-color);
+}
+
+
+.panel-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.panel-header {
+    height: 7rem;
+    background: var(--box-bg);
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 3rem;
+}
+
+
+.panel-header__actions {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.panel-avatar {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.panel-main {
+    padding: 3rem;
+}
+
+.panel-header__title {
+    color: var(--text-color);
+    font-family: "Morabba Bold";
+}
+
+
+
+
+
+
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.stat-card {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1.2rem;
+    box-shadow: var(--shadow);
+}
+
+.stat-title {
+    display: block;
+    color: var(--second-text-color);
+    margin-bottom: 1rem;
+}
+
+.stat-number {
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.dashboard-chart {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1.2rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 3rem;
+}
+
+.dashboard-chart>h3 {
+    color: var(--text-color);
+}
+
+.dashboard-table {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1.2rem;
+    box-shadow: var(--shadow);
+    color: var(--text-color);
+}
+
+.dashboard-questions {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1.2rem;
+    box-shadow: var(--shadow);
+    margin-top: 2rem;
+    color: var(--text-color);
+}
+
+.question-item {
+    padding: 1rem 0;
+    background: var(--second-box-bg);
+    padding: 1rem;
+    margin: .5rem 0;
+}
+
+.question-course{
+    color: var(--second-text-color);
+}
+
+.dashboard-table {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 1.2rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 3rem;
+}
+
+/* خود جدول */
+.dashboard-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.4rem;
+}
+
+/* هد جدول */
+.dashboard-table thead {
+    background: var(--table-head-bg, rgba(0, 0, 0, 0.02));
+}
+
+html.dark .dashboard-table thead {
+    background: var(--table-head-bg-dark, rgba(255, 255, 255, 0.03));
+}
+
+.dashboard-table th,
+.dashboard-table td {
+    padding: 1.2rem 1.4rem;
+    text-align: right;
+}
+
+/* متن هد */
+.dashboard-table th {
+    color: var(--second-text-color);
+    font-weight: 600;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* ردیف‌های بدنه */
+.dashboard-table tbody tr {
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color 0.2s ease;
+}
+
+/* افکت hover روی ردیف‌ها */
+.dashboard-table tbody tr:hover {
+    background-color: var(--hover-bg);
+}
+
+/* متن سلول‌ها */
+.dashboard-table td {
+    color: var(--text-color);
+    white-space: nowrap;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* هدر صفحه */
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2.4rem;
+    gap: 1.6rem;
+}
+
+.page-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-bottom: 0.6rem;
+}
+
+.page-subtitle {
+    font-size: 1.4rem;
+    color: var(--second-text-color);
+}
+
+/* دکمه اصلی (استفاده مجدد در جاهای دیگر هم می‌تونی بکنی) */
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.0rem 1.8rem;
+    border-radius: 0.8rem;
+    background: var(--main-color);
+    color: var(--third-text-color);
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out, transform 0.2s ease-in-out;
+}
+
+.btn-primary:hover {
+    background: var(--main-color, #5a52ff);
+    transform: translateY(-1px);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+/* نوار ابزار بالای جدول */
+.courses-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.6rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.courses-search input {
+    min-width: 24rem;
+    padding: 0.9rem 1.2rem;
+    border-radius: 0.8rem;
+    border: 1px solid var(--second-box-bg);
+    background: var(--box-bg);
+    color: var(--text-color);
+    font-size: 1.4rem;
+}
+
+.courses-search input::placeholder {
+    color: var(--second-text-color);
+}
+
+.courses-filter select {
+    min-width: 18rem;
+    padding: 0.9rem 1.2rem;
+    border-radius: 0.8rem;
+    border: 1px solid var(--second-box-bg);
+    background: var(--box-bg);
+    color: var(--text-color);
+    font-size: 1.4rem;
+}
+
+/* رَپِر جدول */
+.courses-table-wrap {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1.2rem;
+    box-shadow: var(--shadow);
+    overflow-x: auto;
+}
+
+/* خود جدول دوره‌ها */
+.courses-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.4rem;
+}
+
+.courses-table thead {
+    /* background: var(--table-head-bg, rgba(0, 0, 0, 0.02)); */
+    background: var(--box-bg);
+}
+
+html.dark .courses-table thead {
+    /* background: var(--table-head-bg-dark, rgba(255, 255, 255, 0.03)); */
+    background: var(--second-box-bg);
+}
+
+.courses-table th,
+.courses-table td {
+    padding: 1.2rem 1.4rem;
+    text-align: right;
+}
+
+.courses-table th {
+    color: var(--second-text-color);
+    font-weight: 600;
+    border-bottom: 1px solid var(--second-box-bg);
+    white-space: nowrap;
+}
+
+.courses-table tbody tr {
+    border-bottom: 1px solid var(--second-box-bg);
+    transition: background-color 0.3s ease-in-out;
+}
+
+.courses-table tbody tr:hover {
+    background-color: var(--box-bg);
+}
+
+.courses-table td {
+    color: var(--text-color);
+}
+
+/* ستون عنوان دوره کمی عریض‌تر */
+.courses-table td:first-child,
+.courses-table th:first-child {
+    min-width: 22rem;
+}
+
+/* badge وضعیت دوره */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* رنگ‌های وضعیت‌ها */
+.badge-published {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.badge-draft {
+    background: var(--ticket-open-bg);
+    color: var(--ticket-open-text);
+}
+
+.badge-pending {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+.badge-archived {
+    background: var(--ticket-archived-bg);
+    color: var(--ticket-archived-text);
+}
+
+/* دکمه‌های داخل جدول */
+.btn-table {
+    border: none;
+    border-radius: 0.6rem;
+    padding: 0.5rem 0.9rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+    background: transparent;
+    color: var(--second-text-color);
+    transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease;
+    margin-left: 0.4rem;
+    margin-bottom: 0.3rem;
+    white-space: nowrap;
+}
+
+.btn-table--view {
+    color: var(--main-color);
+}
+
+.btn-table--edit {
+    color: #0ea5e9;
+}
+
+.btn-table--danger {
+    color: #ef4444;
+}
+
+.btn-table:hover {
+    background: rgba(148, 163, 184, 0.12);
+    transform: translateY(-1px);
+}
+
+
+input,
+textarea,
+select,
+button {
+    font-family: "Dana Medium";
+}
+
+
+
+
+/* هدر صفحه */
+.page-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 2.4rem;
+}
+
+.page-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.page-subtitle {
+    font-size: 1.4rem;
+    color: var(--second-text-color);
+}
+
+/* نوار ابزار */
+.students-toolbar {
+    display: flex;
+    gap: 1.6rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.students-search-input,
+.students-select {
+    padding: 1rem 1.4rem;
+    border-radius: 0.8rem;
+    border: 1px solid var(--second-box-bg);
+    /* background: var(--input-bg, var(--card-bg)); */
+    background-color: var(--box-bg);
+    color: var(--text-color);
+    font-size: 1.4rem;
+}
+
+.students-search-input::placeholder {
+    color: var(--second-text-color);
+}
+
+/* رپِر جدول */
+.students-table-wrap {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1.2rem;
+    box-shadow: var(--shadow);
+    overflow-x: auto;
+}
+
+/* جدول */
+.students-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.4rem;
+}
+
+.students-table thead {
+    /* background: var(--table-head-bg, rgba(0, 0, 0, 0.02)); */
+    background-color: var(--box-bg);
+}
+
+.students-table th,
+.students-table td {
+    padding: 1.2rem 1.4rem;
+    text-align: right;
+    color: var(--text-color);
+}
+
+.students-table th {
+    color: var(--second-text-color);
+    font-weight: 600;
+}
+
+.students-table tbody tr {
+    border-bottom: 1px solid var(--second-box-bg);
+    transition: background-color 0.3s ease-in-out;
+}
+
+.students-table tbody tr:hover {
+    background: var(--second-box-bg);
+}
+
+/* badge ها */
+.badge {
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.badge-active {
+    background: var(ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.badge-inactive {
+    background: var(ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+/* دکمه های جدول */
+.btn-table {
+    border: none;
+    border-radius: 0.6rem;
+    padding: 0.6rem 1rem;
+    cursor: pointer;
+    background: transparent;
+    font-size: 1.3rem;
+    transition: 0.3s ease-in-out;
+    color: var(--second-text-color);
+}
+
+.btn-table--view {
+    color: var(--main-color);
+}
+
+.btn-table--danger {
+    color: #ef4444;
+}
+
+.btn-table:hover {
+    background: rgba(148, 163, 184, 0.12);
+}
+
+
+/* هدر صفحه */
+.page-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.page-subtitle {
+    font-size: 1.4rem;
+    color: var(--second-text-color);
+}
+
+/* نوار ابزار */
+.qa-toolbar {
+    display: flex;
+    gap: 1.6rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+}
+
+.qa-search-input,
+.qa-select {
+    padding: 1rem 1.4rem;
+    border-radius: 0.8rem;
+    border: 1px solid var(--second-text-color);
+    background: var(--box-bg);
+    color: var(--text-color);
+    font-size: 1.4rem;
+}
+
+.qa-search-input::placeholder {
+    color: var(--second-text-color);
+}
+
+/* ساختار دو ستونه */
+.qa-layout {
+    display: grid;
+    grid-template-columns: 32rem 1fr;
+    gap: 2rem;
+}
+
+@media(max-width: 768px) {
+    .qa-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* لیست سوالات */
+.qa-list {
+    background: var(--box-bg);
+    padding: 1.4rem;
+    border-radius: 1rem;
+    box-shadow: var(--shadow);
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+.qa-item {
+    background: var(--second-box-bg);
+    padding: 1.2rem 1.4rem;
+    border-radius: 0.8rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.qa-item:hover {
+    background: var(--bg-grad-2);
+}
+
+.qa-item-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.qa-item-course {
+    font-size: 1.3rem;
+    color: var(--second-text-color);
+    margin-top: 0.3rem;
+}
+
+.qa-item-status {
+    display: inline-block;
+    margin-top: 0.6rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 999px;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.qa-item-status.waiting {
+    background: var(--ticket-open-bg);
+    color: var(--ticket-open-text);
+}
+
+.qa-item-status.answered {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.qa-item-status.closed {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+/* بخش نمایش سوال */
+.qa-view {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: var(--shadow);
+    min-height: 50vh;
+}
+
+.qa-view-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+}
+
+.qa-view-course {
+    font-size: 1.3rem;
+    color: var(--second-text-color);
+    margin-bottom: 2rem;
+}
+
+.qa-view-question,
+.qa-view-answer {
+    background: var(--second-box-bg);
+    padding: 1.4rem;
+    border-radius: 0.8rem;
+    margin-bottom: 2rem;
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.qa-view-answer {
+    background: var(--main-color) !important;
+    color: var(--third-text-color);
+}
+
+.qa-view-status-closed {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+    padding: 1rem 1.4rem;
+    border-radius: 0.8rem;
+    font-size: 1.3rem;
+    margin-bottom: 1.6rem;
+}
+
+/* باکس ارسال پاسخ */
+.qa-reply-box {
+    margin-top: 2rem;
+}
+
+.qa-reply-box textarea {
+    width: 100%;
+    padding: 1.2rem 1.4rem;
+    border-radius: 0.8rem;
+    border: 1px solid var(--second-text-color);
+    background: var(--second-box-bg);
+    color: var(--text-color);
+    font-size: 1.4rem;
+    resize: vertical;
+    min-height: 12rem;
+}
+
+.qa-reply-btn {
+    margin-top: 1.2rem;
+    padding: 1rem 1.8rem;
+    background: var(--main-color);
+    color: var(--third-text-color);
+    border-radius: 0.8rem;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.qa-reply-btn:hover {
+    opacity: 0.9;
+}
+
+
+
+
+
+
+
+
+/* کارت های آمار */
+
+.income-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.income-card {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: var(--shadow);
+}
+
+.income-card-title {
+    font-size: 1.4rem;
+    color: var(--second-text-color);
+    margin-bottom: 1rem;
+}
+
+.income-card-value {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+
+/* نمودار */
+
+.income-chart-box {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 3rem;
+}
+
+.chart-header h3 {
+    font-size: 1.6rem;
+    color: var(--text-color);
+    margin-bottom: 1.5rem;
+}
+
+
+/* جدول تراکنش */
+
+.transactions-box {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: var(--shadow);
+}
+
+.transactions-header h3 {
+    font-size: 1.6rem;
+    color: var(--text-color);
+    margin-bottom: 1.6rem;
+}
+
+.transactions-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.transactions-table th {
+    text-align: right;
+    padding: 1.2rem;
+    font-size: 1.3rem;
+    color: var(--second-text-color);
+    border-bottom: 1px solid var(--second-box-bg);
+}
+
+.transactions-table td {
+    padding: 1.2rem;
+    font-size: 1.4rem;
+    color: var(--text-color);
+    border-bottom: 1px solid var(--second-box-bg);
+}
+
+.transactions-table tr:hover {
+    background: var(--second-box-bg);
+}
+
+/* وضعیت */
+
+.trx-status {
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    font-size: 1.2rem;
+}
+
+.trx-status.success {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.trx-status.pending {
+    background: var(--ticket-open-bg);
+    color: var(--ticket-open-text);
+}
+
+
+
+
+
+
+/* دکمه افزودن سرفصل */
+
+.add-section-btn {
+    background: var(--main-color);
+    color: var(--third-text-color);
+    padding: 1rem 1.8rem;
+    border: none;
+    border-radius: 0.7rem;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+/* سرفصل */
+
+.section-seassion {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.section-title {
+    font-size: 1.6rem;
+    color: var(--text-color);
+}
+
+.section-actions {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.section-btn {
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.section-btn.add {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.section-btn.edit {
+    background: var(--ticket-edit-bg);
+    color: var(--ticket-edit-text)
+}
+
+.section-btn.delete {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text)
+}
+
+/* جلسات */
+
+.lessons-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.lesson {
+    background: var(--second-box-bg);
+    padding: 1.4rem;
+    border-radius: 0.7rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lesson-info {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.lesson-title {
+    font-size: 1.4rem;
+    color: var(--text-color);
+}
+
+.lesson-meta {
+    font-size: 1.2rem;
+    color: var(--second-text-color);
+}
+
+/* وضعیت جلسه */
+
+.lesson-status {
+    font-size: 1.2rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 0.4rem;
+}
+
+.lesson-status.free {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.lesson-status.locked {
+    background: var(--ticket-open-bg);
+    color: var(--ticket-open-text);
+}
+
+/* دکمه ها */
+
+.lesson-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.lesson-btn {
+    padding: 0.5rem 0.9rem;
+    border: none;
+    border-radius: 0.4rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.lesson-btn.edit {
+    background: var(--ticket-edit-bg);
+    color: var(--ticket-edit-text);
+}
+
+.lesson-btn.delete {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+.add-ticket-btn {
+    background: var(--main-color);
+    color: var(--third-text-color);
+    padding: 1rem 1.8rem;
+    border-radius: 0.7rem;
+    font-size: 1.4rem;
+    border: none;
+    cursor: pointer;
+}
+
+/* ابزارها */
+
+.ticket-tools {
+    display: flex;
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.ticket-tools input,
+.ticket-tools select {
+    background: var(--box-bg);
+    border: 1px solid var(--second-box-bg);
+    padding: 1rem 1.2rem;
+    border-radius: 0.7rem;
+    font-size: 1.4rem;
+    flex: 1;
+    color: var(--text-color);
+}
+
+/* تیکت‌ها */
+
+.ticket-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.ticket-card {
+    background: var(--box-bg);
+    padding: 1.6rem;
+    border-radius: 0.8rem;
+    box-shadow: var(--shadow);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+.ticket-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: var(--text-color);
+}
+
+.ticket-meta {
+    font-size: 1.2rem;
+    color: var(--second-text-color);
+    display: flex;
+    gap: 1.2rem;
+}
+
+.ticket-status {
+    padding: 0.4rem 0.8rem;
+    font-size: 1.1rem;
+    border-radius: 0.5rem;
+}
+
+.ticket-status.open {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.ticket-status.answered {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.ticket-status.closed {
+    background: #e5e7eb;
+    color: #4b5563;
+}
+
+
+.ticket-view-box {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: var(--shadow);
+}
+
+.ticket-info{
+    color: var(--second-text-color);
+}
+
+.ticket-info h3 {
+    font-size: 1.6rem;
+    margin-bottom: 0.8rem;
+}
+
+.ticket-messages {
+    margin: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+/* پیام دانشجو */
+.message.student {
+    background: #f3f4f6;
+    padding: 1rem;
+    border-radius: 0.7rem;
+    width: 80%;
+}
+
+/* پیام مدرس */
+.message.instructor {
+    background: #dbeafe;
+    padding: 1rem;
+    border-radius: 0.7rem;
+    width: 80%;
+    margin-right: auto;
+}
+
+.msg-text {
+    font-size: 1.3rem;
+}
+
+.msg-time {
+    font-size: 1.1rem;
+    color: var(--second-text-color);
+}
+
+/* فرم پاسخ */
+
+.ticket-reply-box {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.ticket-reply-box textarea {
+    height: 14rem;
+    padding: 1rem;
+    font-size: 1.4rem;
+    border-radius: 0.8rem;
+    border: 1px solid var(--second-box-bg);
+    background: var(--second-box-bg);
+    color: var(--text-color);
+}
+
+.ticket-reply-box button {
+    background: var(--main-color);
+    color: #fff;
+    padding: 1rem;
+    border: none;
+    font-size: 1.4rem;
+    border-radius: 0.7rem;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+.profile-container {
+    display: flex;
+    gap: 3rem;
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1.2rem;
+    box-shadow: var(--shadow);
+}
+
+/* بخش عکس پروفایل */
+
+.profile-photo-box {
+    width: 22rem;
+    text-align: center;
+}
+
+.profile-photo {
+    width: 14rem;
+    height: 14rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 4px solid var(--main-color);
+}
+
+.upload-btn {
+    display: inline-block;
+    padding: 0.8rem 1.4rem;
+    background: var(--second-box-bg);
+    border-radius: 0.6rem;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: var(--main-color);
+}
+
+/* فرم پروفایل */
+
+.profile-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.form-group label {
+    font-size: 1.3rem;
+    color: var(--second-text-color);
+}
+
+.form-group input,
+.form-group textarea {
+    background: var(--second-box-bg);
+    border: 1px solid var(--border-color);
+    padding: 1rem;
+    font-size: 1.4rem;
+    border-radius: 0.8rem;
+    color: var(--text-color);
+}
+
+.form-group textarea {
+    height: 14rem;
+    resize: none;
+}
+
+.save-btn {
+    background: var(--main-color);
+    color: #fff;
+    padding: 1rem 1.5rem;
+    border: none;
+    border-radius: 0.7rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+
+
+.add-course-container {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1.2rem;
+    box-shadow: var(--shadow);
+    display: flex;
+    justify-content: center;
+}
+
+.form-box-course-add {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.h4-size {
+    font-size: 1.4rem;
+    color: var(--second-text-color);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    background: var(--second-box-bg);
+    border: 1px solid var(--border-color);
+    padding: 1rem;
+    border-radius: 0.8rem;
+    color: var(--text-color);
+    font-size: 1.4rem;
+}
+
+/* دو ستونه */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+/* کاور پیش‌نمایش */
+.cover-preview {
+    width: 18rem;
+    height: 12rem;
+    object-fit: cover;
+    margin-top: 1rem;
+    border-radius: 0.8rem;
+    border: 2px solid var(--main-color);
+}
+
+/* دکمه ذخیره */
+.btn-primary {
+    background: var(--main-color);
+    color: #fff;
+    padding: 1.2rem;
+    font-size: 1.4rem;
+    border: none;
+    border-radius: 0.7rem;
+    cursor: pointer;
+}
+
+
+
+.modal-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    opacity:0;
+    pointer-events:none;
+    transition:0.2s;
+    z-index:2000;
+}
+
+.modal-overlay.active{
+    opacity:1;
+    pointer-events:auto;
+}
+
+.modal-box{
+    width:42rem;
+    background:var(--box-bg);
+    padding:2rem;
+    border-radius:1rem;
+    box-shadow:var(--shadow);
+}
+
+.modal-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:1.5rem;
+}
+
+.modal-header h3{
+    font-size:1.6rem;
+}
+
+.close-modal{
+    background:none;
+    border:none;
+    font-size:1.8rem;
+    cursor:pointer;
+}
+
+.modal-form{
+    display:flex;
+    flex-direction:column;
+    gap:1.4rem;
+}
+
+.student-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    width: 400px;
+    background: var(--box-bg);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.close {
+    float: left;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+
+
+
+
+
+
+
+/* Header */
+.portfolio-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:2rem;
+}
+
+.portfolio-header h2{
+    color: var(--text-color);
+}
+
+.add-portfolio-btn{
+    padding:.8rem 1.5rem;
+    border-radius:.7rem;
+    border:none;
+    cursor:pointer;
+    background:var(--main-color);
+    color:var(--third-text-color);
+}
+
+/* Cards */
+.portfolio-list{
+    display:flex;
+    flex-direction:column;
+    gap:1.5rem;
+}
+
+.portfolio-card{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:1.5rem;
+    background:var(--box-bg);
+    padding:1.5rem;
+    border-radius:1rem;
+    border:1px solid var(--border-color);
+}
+
+.portfolio-img{
+    width:100px;
+    height:80px;
+    object-fit:cover;
+    border-radius:.7rem;
+}
+
+.portfolio-info h3{
+    margin-bottom:.5rem;
+    color: var(--second-text-color);
+}
+
+.portfolio-course{
+    font-size:1.3rem;
+    color: var(--second-text-color)
+}
+
+.portfolio-info a{
+    color: var(--main-color);
+}
+
+
+.delete-portfolio{
+    background:#ff4a4a;
+    border:none;
+    color:#fff;
+    padding:.6rem 1.2rem;
+    border-radius:.6rem;
+    cursor:pointer;
+}
+
+/* Modal */
+.modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.5);
+    display:none;
+    justify-content:center;
+    align-items:center;
+}
+
+.modal.show{
+    display:flex;
+}
+
+.modal-content{
+    background:var(--box-bg);
+    padding:2rem;
+    border-radius:1rem;
+    width:90%;
+    max-width:400px;
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+}
+
+.modal-content input,
+.modal-content select{
+    padding:.7rem;
+    border-radius:.5rem;
+    border:1px solid var(--border-color);
+    background:var(--second-box-bg);
+    color:var(--text-color);
+}
+
+.modal-actions{
+    display:flex;
+    justify-content:space-between;
+}
+

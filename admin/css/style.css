@@ -1,0 +1,1305 @@
+.admin-layout {
+    display: grid;
+    grid-template-columns: 22rem 1fr;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.admin-sidebar {
+    background: var(--box-bg);
+    padding: 2rem;
+    box-shadow: var(--shadow);
+
+}
+
+.sidebar-logo {
+    font-size: 1.8rem;
+    color: var(--text-color);
+}
+
+.sidebar-menu a {
+    display: block;
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+    border-radius: .8rem;
+    color: var(--text-color);
+    text-decoration: none;
+    transition: .2s;
+    font-size: 1.4rem;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background: var(--main-color);
+    color: var(--third-text-color);
+}
+
+/* Header */
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    background: var(--box-bg);
+    box-shadow: var(--shadow);
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--text-color);
+}
+
+/* Content */
+.admin-content {
+    padding: 2rem;
+}
+
+.admin-content>div {
+    margin: 1.5rem 0;
+}
+
+.page-title {
+    font-size: 2rem;
+}
+
+.page-subtitle {
+    color: var(--second-text-color);
+}
+
+.sidebar-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+.sidebar-close {
+    display: none;
+    font-size: 2rem;
+    border: none;
+    background: none;
+    cursor: pointer;
+    color: var(--text-color);
+}
+
+/* overlay */
+.sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    pointer-events: none;
+    transition: .2s;
+    z-index: 1500;
+}
+
+.sidebar-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.courses-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    color: var(--text-color);
+}
+
+.add-course-btn {
+    padding: .8rem 1.4rem;
+    background: var(--main-color);
+    border: none;
+    border-radius: .7rem;
+    color: var(--third-text-color);
+    cursor: pointer;
+    font-size: 1.3rem;
+}
+
+.search-box {
+    margin-bottom: 1.5rem;
+}
+
+.search-box input {
+    width: 100%;
+    padding: .9rem 1rem;
+    border-radius: .6rem;
+    border: 1px solid var(--second-box-bg);
+    font-size: 1.4rem;
+}
+
+/* جدول */
+.courses-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--box-bg);
+    border-radius: .8rem;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.courses-table th,
+.courses-table td {
+    padding: 1rem;
+    text-align: center;
+    color: var(--second-text-color);
+}
+
+.courses-table tr:nth-child(even) {
+    background: var(--second-box-bg);
+}
+
+.course-img {
+    width: 5rem;
+    height: 5rem;
+    object-fit: cover;
+    border-radius: .5rem;
+}
+
+.badge {
+    padding: .4rem .9rem;
+    border-radius: .5rem;
+    font-size: 1.2rem;
+}
+
+.badge.success {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.edit-btn,
+.delete-btn {
+    padding: .5rem 1rem;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background: var(--ticket-edit-bg);
+    color: var(--ticket-edit-text);
+}
+
+.delete-btn {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+input,
+textarea,
+select,
+button {
+    font-family: "Dana Medium";
+}
+
+.teachers-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.teachers-header h1 {
+    color: var(--text-color);
+}
+
+.add-teacher-btn {
+    padding: .9rem 1.4rem;
+    background: var(--main-color);
+    border: none;
+    border-radius: .7rem;
+    color: var(--third-text-color);
+    cursor: pointer;
+}
+
+.teacher-search-filter {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.teacher-search-filter input,
+.teacher-search-filter select {
+    padding: .8rem 1rem;
+    border-radius: .6rem;
+    border: 1px solid var(--second-box-bg);
+    font-size: 1.3rem;
+}
+
+.teachers-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--box-bg);
+    border-radius: .8rem;
+    box-shadow: var(--shadow);
+}
+
+.teachers-table th,
+.teachers-table td {
+    padding: 1rem;
+    text-align: center;
+}
+
+.teachers-table tr:nth-child(even) {
+    background: var(--second-box-bg);
+}
+
+.teacher-img {
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.badge {
+    padding: .3rem .8rem;
+    border-radius: .5rem;
+    font-size: 1.2rem;
+}
+
+.badge.success {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.badge.danger {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+.teacher-search-filter input,
+.teacher-search-filter select {
+    color: var(--text-color);
+    background: var(--box-bg);
+}
+
+.teachers-table {
+    color: var(--text-color);
+}
+
+.teachers-table th {
+    color: var(--text-color);
+}
+
+.teachers-table td {
+    color: var(--second-text-color);
+}
+
+
+.modal-content {
+    background: var(--box-bg);
+    color: var(--text-color);
+}
+
+.modal-content label {
+    color: var(--second-text-color);
+}
+
+.modal-content input,
+.modal-content select {
+    color: var(--text-color);
+    background: var(--second-box-bg);
+}
+
+.teacher-view-box {
+    background: var(--box-bg);
+    color: var(--text-color);
+    padding: 2rem;
+    border-radius: 1rem;
+    width: 92%;
+    max-width: 450px;
+}
+
+.teacher-view-info {
+    display: flex;
+    gap: 1.5rem;
+    flex-direction: column;
+    align-items: center;
+}
+
+.teacher-view-img {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.teacher-view-info p {
+    color: var(--text-color);
+    margin-bottom: .8rem;
+}
+
+.teacher-view-info strong {
+    color: var(--second-text-color);
+}
+
+.cancel-btn {
+    background: var(--main-color);
+    color: var(--third-text-color);
+    border: none;
+    border-radius: .3rem;
+    padding: .5rem 1rem;
+}
+
+
+
+
+
+
+.articles-page {
+    padding: 2rem;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.page-title {
+    font-size: 1.8rem;
+    color: var(--text-color);
+}
+
+.add-btn {
+    background: var(--main-color);
+    color: var(--third-text-color);
+    border: none;
+    padding: .7rem 1.4rem;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+
+.article-tools {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.search-input {
+    flex: 1;
+    padding: .7rem;
+    background: var(--box-bg);
+    border: none;
+    color: var(--text-color);
+    border-radius: .5rem;
+}
+
+.filter-select {
+    padding: .7rem;
+    background: var(--box-bg);
+    border: none;
+    color: var(--text-color);
+    border-radius: .5rem;
+}
+
+
+
+.articles-table {
+    background: var(--box-bg);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+
+.table-head {
+    display: grid;
+    grid-template-columns: 80px 1fr 1fr 120px 120px 200px;
+    padding: 1rem;
+    background: var(--second-box-bg);
+    color: var(--second-text-color);
+
+}
+
+.table-head span {
+    font-size: 1.3rem;
+}
+
+
+.table-row {
+    display: grid;
+    grid-template-columns: 80px 1fr 1fr 120px 120px 200px;
+    align-items: center;
+    padding: 1rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.table-row img {
+    width: 60px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: .3rem;
+}
+
+.table-row p {
+    color: var(--text-color);
+    font-size: 1.3rem;
+}
+
+
+.status {
+    font-size: .8rem;
+    padding: .3rem .6rem;
+    border-radius: .4rem;
+    width: fit-content;
+}
+
+.published {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text) !important;
+}
+
+.draft {
+    background: var(--ticket-open-bg);
+    color: var(--ticket-open-text) !important;
+}
+
+
+.actions {
+    display: flex;
+    gap: .5rem;
+}
+
+.actions button {
+    border: none;
+    padding: .4rem .7rem;
+    border-radius: .4rem;
+    cursor: pointer;
+}
+
+.view-btn {
+    background: var(--ticket-edit-bg);
+    color: var(--ticket-edit-text);
+}
+
+.edit-btn {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.delete-btn {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+.modal-article {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .4);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.modal-content {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.modal-title {
+    color: var(--text-color);
+    font-size: 1.4rem;
+}
+
+.modal-input {
+    padding: .7rem;
+    background: var(--second-box-bg);
+    border: none;
+    color: var(--text-color);
+    border-radius: .5rem;
+}
+
+.modal-textarea {
+    height: 120px;
+    padding: .7rem;
+    background: var(--second-box-bg);
+    border: none;
+    color: var(--text-color);
+    border-radius: .5rem;
+    resize: none;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.save-btn {
+    background: var(--primary-color);
+    color: var(--third-text-color);
+    border: none;
+    padding: .6rem 1rem;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+    border: none;
+    padding: .6rem 1rem;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+
+.page-title {
+    color: var(--text-color);
+    font-size: 1.7rem;
+    margin-bottom: 2rem;
+}
+
+.comment-tools {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.comments-table {
+    background: var(--box-bg);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.table-head {
+    display: grid;
+    grid-template-columns: 150px 200px 1fr 120px 120px 180px;
+    padding: 1rem;
+    background: var(--second-box-bg);
+    color: var(--second-text-color);
+
+}
+
+.table-row {
+    display: grid;
+    grid-template-columns: 150px 200px 1fr 120px 120px 180px;
+    align-items: center;
+    padding: 1rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.comment-text {
+    line-height: 1.6;
+}
+
+
+
+.status {
+    font-size: .8rem;
+    padding: .3rem .6rem;
+    border-radius: .4rem;
+    width: fit-content;
+}
+
+.pending {
+    background: var(--ticket-open-bg);
+    color: var(--ticket-open-text) !important;
+}
+
+.approved {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text) !important;
+}
+
+
+
+.actions {
+    display: flex;
+    gap: .5rem;
+}
+
+.actions button {
+    border: none;
+    padding: .4rem .8rem;
+    border-radius: .4rem;
+    cursor: pointer;
+}
+
+.approve-btn {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.delete-btn {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+
+.categories-page {
+    padding: 2rem;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.page-title {
+    color: var(--text-color);
+}
+
+.add-category-btn {
+    background: var(--ticket-edit-text);
+    border: none;
+    padding: .6rem 1.2rem;
+    color: var(--ticket-edit-bg);
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+
+
+.categories-table {
+    background: var(--box-bg);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.table-head {
+    display: grid;
+    grid-template-columns: 1fr 150px 150px 200px;
+    padding: 1rem;
+    background: var(--second-box-bg);
+    color: var(--second-text-color);
+}
+
+.table-row {
+    display: grid;
+    grid-template-columns: 1fr 150px 150px 200px;
+    align-items: center;
+    padding: 1rem;
+    border-top: 1px solid var(--second-box-bg);
+}
+
+.table-row p {
+    color: var(--text-color);
+}
+
+
+
+.actions {
+    display: flex;
+    gap: .5rem;
+}
+
+.actions button {
+    border: none;
+    padding: .4rem .8rem;
+    border-radius: .4rem;
+    cursor: pointer;
+    font-size: .8rem;
+}
+
+.edit-btn {
+    background: var(--ticket-edit-bg);
+    color: var(--ticket-edit-text);
+}
+
+.delete-btn {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+
+/* modal */
+
+.modal-cat {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #00000060;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.modal-content h3 {
+    color: var(--text-color);
+}
+
+.modal-content input,
+.modal-content select {
+    padding: .7rem;
+    border: none;
+    border-radius: .4rem;
+    background: var(--second-box-bg);
+    color: var(--text-color);
+}
+
+.save-category {
+    background: var(--ticket-answered-text);
+    color: var(--ticket-answered-bg);
+    border: none;
+    padding: .7rem;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+.tickets-page {
+    padding: 2rem;
+}
+
+.tickets-table {
+    background: var(--box-bg);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.table-head {
+    display: grid;
+    grid-template-columns: 150px 1fr 150px 150px 220px;
+    padding: 1rem;
+    background: var(--second-box-bg);
+    color: var(--second-text-color);
+}
+
+.table-row {
+    display: grid;
+    grid-template-columns: 150px 1fr 150px 150px 220px;
+    align-items: center;
+    padding: 1rem;
+    border-top: 1px solid var(--second-box-bg);
+}
+
+.table-row p {
+    color: var(--text-color);
+}
+
+/* -------- Ticket Status -------- */
+
+.ticket-status {
+    padding: .35rem .8rem;
+    border-radius: 999px;
+    font-size: .75rem;
+    font-weight: 600;
+    width: fit-content;
+}
+
+.ticket-status.open {
+    background: var(--ticket-open-bg);
+    color: var(--ticket-open-text);
+}
+
+.ticket-status.answered {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.ticket-status.closed {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+.ticket-status.archived {
+    background: var(--ticket-archived-bg);
+    color: var(--ticket-archived-text);
+}
+
+/* -------- Buttons -------- */
+
+.actions {
+    display: flex;
+    gap: .5rem;
+}
+
+.btn {
+    border: none;
+    padding: .4rem .8rem;
+    border-radius: .4rem;
+    font-size: .75rem;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn.edit {
+    background: var(--ticket-edit-bg);
+    color: var(--ticket-edit-text);
+}
+
+.btn.answered {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.btn.close {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+.btn.archive {
+    background: var(--ticket-archived-bg);
+    color: var(--ticket-archived-text);
+}
+
+
+/* Modal (قبلاً داشتیم، فقط استایل جدید اضافه شده) */
+.modal-ticket {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #00000060;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.reply-ticket-box {
+    width: 500px;
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.reply-ticket-box h3 {
+    color: var(--text-color);
+    font-size: 1.3rem;
+    margin-bottom: .5rem;
+}
+
+.ticket-info {
+    background: var(--second-box-bg);
+    padding: 1rem;
+    border-radius: .7rem;
+    color: var(--text-color);
+    font-size: .9rem;
+}
+
+.user-message {
+    background: var(--box-bg);
+    padding: .8rem;
+    border-radius: .5rem;
+    margin-top: .5rem;
+    max-height: 150px;
+    overflow-y: auto;
+    line-height: 1.7;
+    color: var(--text-color);
+}
+
+#adminReply {
+    width: 100%;
+    height: 130px;
+    padding: 1rem;
+    resize: none;
+    background: var(--second-box-bg);
+    color: var(--text-color);
+    border: none;
+    border-radius: .5rem;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.send-reply {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+    padding: .6rem 1.2rem;
+    border: none;
+    border-radius: .5rem;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.close-reply-modal {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+    padding: .6rem 1.2rem;
+    border: none;
+    border-radius: .5rem;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.dashboard {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Stats Cards */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.stat-box {
+    background: var(--box-bg);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 0 10px #00000015;
+}
+
+.stat-box h3 {
+    color: var(--second-text-color);
+    font-size: .95rem;
+    margin-bottom: .5rem;
+}
+
+.stat-number {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+
+/* Charts */
+.charts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.chart-box {
+    background: var(--box-bg);
+    padding: 1.5rem;
+    border-radius: 1rem;
+}
+
+.chart-box h3 {
+    margin-bottom: 1rem;
+    color: var(--text-color);
+}
+
+
+/* Latest Boxes */
+.latest-box {
+    background: var(--box-bg);
+    padding: 1.5rem;
+    border-radius: 1rem;
+}
+
+.latest-box h3 {
+    margin-bottom: 1rem;
+    color: var(--text-color);
+}
+
+.latest-list .latest-row {
+    display: grid;
+    grid-template-columns: 150px 1fr 180px 150px;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.latest-row p {
+    color: var(--text-color);
+}
+
+.latest-row p.bold {
+    font-weight: 600;
+}
+
+/* Status Tags */
+.status {
+    padding: .35rem .8rem;
+    border-radius: 999px;
+    font-size: .75rem;
+    font-weight: 600;
+    width: fit-content;
+}
+
+.status.success {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.status.failed {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+.status.warning {
+    background: var(--ticket-open-bg);
+    color: var(--ticket-open-text);
+}
+
+.users-page {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.user-filters {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.user-filters input,
+.user-filters select {
+    padding: .7rem 1rem;
+    border-radius: .5rem;
+    border: none;
+    background: var(--second-box-bg);
+    color: var(--text-color);
+}
+
+
+/* Table Responsive */
+.table-container {
+    overflow-x: auto;
+    background: var(--box-bg);
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.main-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.main-table th {
+    text-align: right;
+    padding: 1rem;
+    color: var(--second-text-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.main-table td {
+    padding: 1rem;
+    color: var(--text-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.status.success {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+    padding: .3rem .7rem;
+    border-radius: 999px;
+    font-size: .75rem;
+}
+
+
+.see-user,
+.ban-user {
+    padding: .5rem .9rem;
+    border: none;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+.see-user {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.ban-user {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+
+@media(max-width:650px) {
+    .main-table thead {
+        display: none;
+    }
+
+    .main-table tr {
+        display: block;
+        margin-bottom: 1rem;
+        background: var(--second-box-bg);
+        padding: 1rem;
+        border-radius: .7rem;
+    }
+
+    .main-table td {
+        display: grid;
+        grid-template-columns: 120px 1fr;
+        padding: .7rem 0;
+        border: none;
+    }
+
+    .main-table td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        color: var(--second-text-color);
+    }
+}
+
+
+.transactions-page {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.trans-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.trans-filters input,
+.trans-filters select {
+    padding: .7rem 1rem;
+    border-radius: .5rem;
+    border: none;
+    background: var(--second-box-bg);
+    color: var(--text-color);
+}
+
+.trans-view-btn {
+    padding: .5rem 1rem;
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+    border: none;
+    border-radius: .5rem;
+    cursor: pointer;
+    font-size: .8rem;
+}
+
+.trans-view-box {
+    width: 450px;
+    max-width: 95%;
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.trans-item {
+    background: var(--second-box-bg);
+    padding: .8rem;
+    border-radius: .5rem;
+    color: var(--text-color);
+}
+
+.modal-pay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #00000060;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.coupon-page {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    color: var(--text-color);
+}
+
+.coupon-top-bar {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.add-coupon-btn {
+    background: var(--success-bg);
+    color: var(--success-text);
+    border: none;
+    padding: .7rem 1.2rem;
+    border-radius: .6rem;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.coupon-top-bar input {
+    background: var(--second-box-bg);
+    border: none;
+    padding: .7rem 1rem;
+    border-radius: .6rem;
+    color: var(--text-color);
+}
+
+.coupon-status {
+    padding: .3rem .8rem;
+    border-radius: 1rem;
+    font-size: .8rem;
+}
+
+.coupon-status.active {
+    background: var(--ticket-answered-bg);
+    color: var(--ticket-answered-text);
+}
+
+.coupon-status.inactive {
+    background: var(--ticket-closed-bg);
+    color: var(--ticket-closed-text);
+}
+
+
+.modal-offer-code {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #00000060;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.coupon-modal {
+    width: 450px;
+    max-width: 95%;
+    background: var(--box-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.coupon-modal input,
+.coupon-modal select {
+    background: var(--second-box-bg);
+    border: none;
+    padding: .7rem 1rem;
+    border-radius: .6rem;
+    color: var(--text-color);
+}
+
+.save-coupon-btn {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: .7rem;
+    border-radius: .6rem;
+    cursor: pointer;
+}

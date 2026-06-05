@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../image/header-logo.png">
+    <title>تیکت ها من پرودرس</title>
+
+    <meta name="description"
+        content="پرو درس، مرجع دوره‌های آموزش برنامه‌نویسی، طراحی وب و مهارت‌های دیجیتال با مدرس‌های حرفه‌ای و تمرین‌های پروژه‌محور." />
+
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/font.css">
+    <link rel="stylesheet" href="../css/_Normall.css">
+    <link rel="stylesheet" href="../css/graid.css">
+    <link rel="stylesheet" href="../css/app.css">
+    <link rel="stylesheet" href="../css/index.css">
+
+    <link rel="stylesheet" href="./css/user.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <svg class="hidden">
+        <symbol id="shopping-cart" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+        </symbol>
+        <symbol id="arrow-left-end-on-rectangle" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+            stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M15.75 9V5.25A2.25 2.25 0 0 0 13.5 3h-6a2.25 2.25 0 0 0-2.25 2.25v13.5A2.25 2.25 0 0 0 7.5 21h6a2.25 2.25 0 0 0 2.25-2.25V15M12 9l-3 3m0 0 3 3m-3-3h12.75" />
+        </symbol>
+        <symbol id="chevron-down" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+        </symbol>
+        <symbol id="bars-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </symbol>
+        <symbol id="x-mark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+        </symbol>
+    </svg>
+
+    <div id="global-toast" class="toast"></div>
+
+
+    <article class="container">
+
+        <section class="user-panel">
+
+            <!-- سایدبار (همونی که از قبل داری) -->
+            <aside class="user-panel__relative">
+
+                <div class="user-panel__links">
+
+                    <div class="user-panel__top">
+                        <img class="user-panel__image" src="./image/user/teacher4.jpg" alt="user image">
+                        <div class="user-panel__little-info">
+                            <h3 class="little-info__name h3-size">علی محمدی</h3>
+                            <p class="little-info__phone-number p-size">09902468339</p>
+                        </div>
+                    </div>
+
+                    <div class="user-panel__links-bottom">
+                        <ul class="main-links">
+                            <li class="main-links__link-body">
+                                <a href="./index.html" class="main-links__a-tag p-size">
+                                    <span class="a-tag__detail"></span>
+                                    خانه
+                                </a>
+                            </li>
+                            <li class="main-links__link-body">
+                                <a href="./courses.html" class="main-links__a-tag p-size">
+                                    <span class="a-tag__detail"></span>
+                                    دوره های من
+                                </a>
+                            </li>
+                            <li class="main-links__link-body">
+                                <a href="./my-tickets.html" class="main-links__a-tag p-size main-links__a-tag--active">
+                                    <span class="a-tag__detail a-tag__detail--active"></span>
+                                    تیکت های من
+                                </a>
+                            </li>
+                            <li class="main-links__link-body">
+                                <a href="./my-questions.html" class="main-links__a-tag p-size">
+                                    <span class="a-tag__detail"></span>
+                                    پرسش های من
+                                </a>
+                            </li>
+                            <li class="main-links__link-body">
+                                <a href="./my-profile.html" class="main-links__a-tag p-size">
+                                    <span class="a-tag__detail"></span>
+                                    پروفایل من
+                                </a>
+                            </li>
+                            <li class="main-links__link-body">
+                                <a href="./offer-code.html" class="main-links__a-tag p-size">
+                                    <span class="a-tag__detail"></span>
+                                    کدهای تخفیف
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="user-panel__action-btns">
+                        <a href="../index.html" class="p-size go-to-site">بازگشت به سایت</a>
+                        <a href="#" class="p-size log-out">خروج از حساب کاربری</a>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- ناحیه محتوای تیکت‌ها -->
+            <div class="user-panel__info-area">
+
+                <!-- هدر صفحه تیکت -->
+                <div class="tickets-header">
+                    <div>
+                        <h2 class="h2-size">تیکت های من</h2>
+                        <p class="p-size">لیست تیکت‌ها و وضعیت پاسخ دهی آن‌ها</p>
+                    </div>
+                    <button class="public_btn tickets-header__btn" id="open-new-ticket">
+                        ایجاد تیکت جدید
+                    </button>
+                </div>
+
+                <!-- لیست تیکت‌ها -->
+                <div class="tickets-list">
+
+                    <!-- فیلترها (اختیاری) -->
+                    <div class="tickets-filters">
+                        <div class="tickets-filters__group">
+                            <label class="p-size" for="status-filter">وضعیت:</label>
+                            <select id="status-filter" class="tickets-select">
+                                <option value="">همه</option>
+                                <option value="open">در انتظار پاسخ</option>
+                                <option value="answered">پاسخ داده شده</option>
+                                <option value="closed">بسته شده</option>
+                            </select>
+                        </div>
+                        <div class="tickets-filters__group">
+                            <label class="p-size" for="priority-filter">اولویت:</label>
+                            <select id="priority-filter" class="tickets-select">
+                                <option value="">همه</option>
+                                <option value="low">کم</option>
+                                <option value="medium">معمولی</option>
+                                <option value="high">بالا</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- جدول / لیست تیکت‌ها -->
+                    <div class="tickets-table">
+
+                        <!-- هدر -->
+                        <div class="tickets-table__row tickets-table__row--head">
+                            <div>کد تیکت</div>
+                            <div>عنوان</div>
+                            <div>دوره / بخش</div>
+                            <div>وضعیت</div>
+                            <div>اولویت</div>
+                            <div>آخرین بروزرسانی</div>
+                        </div>
+
+                        <!-- ردیف نمونه 1 -->
+                        <a href="#" class="tickets-table__row">
+                            <div>#4587</div>
+                            <div class="tickets-table__title clamp-1">مشکل در دانلود ویدیوهای دوره Python</div>
+                            <div>دوره متخصص Python</div>
+                            <div>
+                                <span class="ticket-status ticket-status--open">در انتظار پاسخ</span>
+                            </div>
+                            <div>
+                                <span class="ticket-priority ticket-priority--high">بالا</span>
+                            </div>
+                            <div>1403/02/21</div>
+                        </a>
+
+                        <!-- ردیف نمونه 2 -->
+                        <a href="#" class="tickets-table__row">
+                            <div>#4571</div>
+                            <div class="tickets-table__title clamp-1">سوال درباره تمرین فصل سوم اکسل</div>
+                            <div>دوره صفر تا صد Excel</div>
+                            <div>
+                                <span class="ticket-status ticket-status--answered">پاسخ داده شده</span>
+                            </div>
+                            <div>
+                                <span class="ticket-priority ticket-priority--medium">معمولی</span>
+                            </div>
+                            <div>1403/02/18</div>
+                        </a>
+
+                        <!-- ردیف نمونه 3 -->
+                        <a href="#" class="tickets-table__row">
+                            <div>#4520</div>
+                            <div class="tickets-table__title clamp-1">پیشنهاد درباره بهبود سایت</div>
+                            <div>عمومی</div>
+                            <div>
+                                <span class="ticket-status ticket-status--closed">بسته شده</span>
+                            </div>
+                            <div>
+                                <span class="ticket-priority ticket-priority--low">کم</span>
+                            </div>
+                            <div>1403/01/29</div>
+                        </a>
+
+                    </div>
+
+                    <!-- اگر تیکتی وجود نداشت -->
+                    <!--
+                <div class="tickets-empty">
+                    <h3 class="h3-size">هنوز هیچ تیکتی ثبت نکرده‌اید</h3>
+                    <p class="p-size">در صورت داشتن سوال یا مشکل می‌توانید اولین تیکت خود را ثبت کنید.</p>
+                    <button class="public_btn" id="open-new-ticket-2">ایجاد اولین تیکت</button>
+                </div>
+                -->
+
+                </div>
+
+
+                <!-- نمایش جزئیات تیکت -->
+                <div class="ticket-view" id="ticket-view">
+
+                    <div class="ticket-view__header">
+                        <h3 class="h3-size">مشکل در دانلود ویدیوهای دوره Python</h3>
+                        <span class="ticket-view__status ticket-status ticket-status--open">
+                            در انتظار پاسخ
+                        </span>
+                    </div>
+
+                    <div class="ticket-chat">
+
+                        <!-- پیام کاربر -->
+                        <div class="ticket-message ticket-message--user">
+                            <p class="p-size">
+                                سلام. من نمی‌توانم ویدیوهای فصل دوم را دانلود کنم.
+                                خطای دانلود دریافت می‌کنم.
+                            </p>
+                            <span class="ticket-message__time">1403/02/21</span>
+                        </div>
+
+                        <!-- پیام پشتیبانی -->
+                        <div class="ticket-message ticket-message--support">
+                            <p class="p-size">
+                                سلام. لطفاً کش مرورگر خود را پاک کنید و دوباره
+                                دانلود را امتحان کنید.
+                            </p>
+                            <span class="ticket-message__time">1403/02/22</span>
+                        </div>
+
+                    </div>
+
+                    <!-- اگر تیکت بسته باشد -->
+                    <div class="ticket-closed-msg p-size">
+                        این تیکت بسته شده است و امکان ارسال پیام جدید وجود ندارد.
+                    </div>
+
+                </div>
+
+
+                <!-- فرم ایجاد تیکت جدید (می‌تونی پاپ‌آپش کنی؛ اینجا داخل صفحه گذاشتم) -->
+                <div class="ticket-form" id="new-ticket-form">
+                    <h3 class="h3-size">ایجاد تیکت جدید</h3>
+                    <p class="p-size">لطفاً اطلاعات تیکت خود را با دقت وارد کنید.</p>
+
+                    <form action="#" method="post">
+                        <div class="ticket-form__group">
+                            <label class="p-size" for="ticket-subject">عنوان تیکت</label>
+                            <input type="text" id="ticket-subject" class="ticket-input"
+                                placeholder="مثلاً: مشکل در ورود به حساب">
+                        </div>
+
+                        <div class="ticket-form__group">
+                            <label class="p-size" for="ticket-department">دپارتمان / بخش</label>
+                            <select id="ticket-department" class="ticket-input">
+                                <option value="">انتخاب کنید</option>
+                                <option value="technical">پشتیبانی فنی</option>
+                                <option value="financial">مالی و پرداخت</option>
+                                <option value="course">سوال درباره دوره</option>
+                                <option value="other">سایر</option>
+                            </select>
+                        </div>
+
+                        <div class="ticket-form__group">
+                            <label class="p-size" for="ticket-priority">اولویت</label>
+                            <select id="ticket-priority" class="ticket-input">
+                                <option value="medium">معمولی</option>
+                                <option value="low">کم</option>
+                                <option value="high">بالا</option>
+                            </select>
+                        </div>
+
+                        <div class="ticket-form__group">
+                            <label class="p-size" for="ticket-message">متن تیکت</label>
+                            <textarea id="ticket-message" class="ticket-input ticket-input--textarea" rows="6"
+                                placeholder="متن کامل مشکل یا سوال خود را توضیح دهید..."></textarea>
+                        </div>
+
+                        <div class="ticket-form__actions">
+                            <button type="submit" class="public_btn">ارسال تیکت</button>
+                            <button type="button" class="public_btn ticket-form__cancel" id="cancel-new-ticket">
+                                انصراف
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+
+        </section>
+
+    </article>
+
+    <!-- toasts -->
+    <script>
+        // showToast("عملیات موفق!", "info");
+        // showToast("خطا رخ داد!", "error");
+        // showToast("لطفاً ورودی‌ها را چک کنید", "warning");
+        // showToast("اطلاعات بارگذاری شد", "info");
+    </script>
+    <script src="../js/theme.js"></script>
+    <script src="./js/ticket.js"></script>
+</body>
+
+</html>
